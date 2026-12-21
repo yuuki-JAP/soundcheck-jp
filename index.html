@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SOUND CHECK｜イヤホン音質比較まとめ（-14 LUFS 統一試聴）</title>
+  <meta name="description" content="AutoEq公開測定データを用いた同一音量（-14 LUFS）聴き比べチャンネル SOUND CHECK の紹介モデル比較表・選び方ガイド・価格チェックページ（PR含む）。" />
+  <meta property="og:title" content="SOUND CHECK｜イヤホン音質比較まとめ（-14 LUFS 統一試聴）" />
+  <meta property="og:description" content="全モデルを -14.0 LUFS の同一音量に揃えて聴き比べた帯域データ比較表と選び方ガイド。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1115'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23FFB37B' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23FFB37B'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0F1115;
+      --surface: #151820;
+      --surface-elev: #1B1F29;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-amber: rgba(255, 179, 123, 0.48);
+      --amber: #FFB37B;
+      --amber-soft: rgba(255, 179, 123, 0.14);
+      --text: #F3F4F6;
+      --text-sub: #A7B1C2;
+      --text-muted: #727D8E;
+      --slate: #89A8B8;
+      --champagne: #CBB799;
+      --mono: ui-monospace, "Bahnschrift", "SFMono-Regular", Menlo, Consolas, monospace;
+      --sans: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* 背景の繊細なアンビエント微光 */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 8%, rgba(255, 179, 123, 0.09) 0%, rgba(15, 17, 21, 0) 48%),
+        radial-gradient(circle at 80% 85%, rgba(137, 168, 184, 0.06) 0%, rgba(15, 17, 21, 0) 44%);
+      z-index: 0;
+    }
+
+    /* ステマ規制対応 PR明示バー */
+    .pr-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 17, 21, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      padding: 8px 14px;
+      font-size: 11px;
+      color: var(--text-sub);
+      letter-spacing: 0.04em;
+    }
+    .pr-badge {
+      display: inline-block;
+      border: 1px solid var(--border-amber);
+      color: var(--amber);
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: 1px;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    /* ヘッダー */
+    .hero {
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: var(--amber);
+    }
+    .brand-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+    .lufs-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+    }
+    .hero h1 {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.4;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    /* エピソード切替タブ */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .tab-btn {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 10px;
+      color: var(--text-sub);
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, color 0.2s;
+      font-family: var(--sans);
+    }
+    .tab-btn .tab-vol {
+      display: block;
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+    .tab-btn .tab-title {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(34, 27, 22, 0.95) 0%, rgba(21, 24, 32, 0.95) 100%);
+      border-color: var(--border-amber);
+      color: var(--text);
+    }
+    .tab-btn.active .tab-vol {
+      color: var(--amber);
+    }
+
+    /* 推しモデル スポットライトカード */
+    .verdict-card {
+      background: linear-gradient(145deg, rgba(33, 26, 21, 0.92) 0%, rgba(19, 22, 29, 0.95) 100%);
+      border: 1px solid var(--border-amber);
+      box-shadow: inset 0 1px 0 rgba(255, 225, 198, 0.12);
+      border-radius: 18px;
+      padding: 20px 18px;
+      margin-bottom: 20px;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--amber);
+      margin-bottom: 10px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 1.5px;
+      background: var(--amber);
+    }
+    .verdict-lead {
+      font-size: 13px;
+      color: var(--amber);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .verdict-name {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .verdict-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: #D6C4B3;
+      margin-bottom: 14px;
+    }
+    .reason-list {
+      list-style: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 10px 0;
+      margin-bottom: 14px;
+    }
+    .reason-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 13.5px;
+      padding: 5px 0;
+      color: #EDF0F5;
+    }
+    .reason-num {
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--amber);
+      flex-shrink: 0;
+    }
+    .caveat-box {
+      background: rgba(18, 25, 34, 0.85);
+      border: 1px solid rgba(137, 168, 184, 0.34);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #D2DFEC;
+      margin-bottom: 16px;
+    }
+    .caveat-label {
+      display: block;
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--slate);
+      margin-bottom: 3px;
+    }
+
+    /* リンクボタン */
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.18s, transform 0.15s;
+      text-align: center;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-rakuten {
+      background: var(--amber);
+      color: #121418;
+    }
+    .btn-amazon {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text);
+    }
+    .btn-sub {
+      font-size: 12px;
+      padding: 9px 8px;
+    }
+    .btn.disabled {
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    /* セクションタイトル */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 26px 0 12px;
+    }
+    .sec-head h2 {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .sec-head span {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+    }
+
+    /* 比較一覧テーブル */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow-x: auto;
+      margin-bottom: 22px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      min-width: 440px;
+    }
+    th {
+      text-align: left;
+      padding: 11px 12px;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      vertical-align: middle;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.is-rec { background: rgba(255, 179, 123, 0.06); }
+    .td-model { font-weight: 700; color: var(--text); }
+    .td-price { font-family: var(--mono); color: var(--text-sub); white-space: nowrap; }
+    .td-num { font-family: var(--mono); white-space: nowrap; }
+    .rec-pill {
+      display: inline-block;
+      margin-left: 5px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #121418;
+      background: var(--amber);
+      padding: 1px 6px;
+      border-radius: 999px;
+      vertical-align: 1px;
+    }
+
+    /* モデル個別カード */
+    .model-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .model-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .model-card.is-rec {
+      border-color: var(--border-amber);
+    }
+    .mc-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .mc-idx-name {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .mc-idx {
+      font-family: var(--mono);
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .mc-name {
+      font-size: 16.5px;
+      font-weight: 700;
+    }
+    .mc-price {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-sub);
+      border: 1px solid var(--border);
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .mc-trait {
+      font-size: 13px;
+      color: #D5DCE6;
+      margin-bottom: 12px;
+    }
+
+    /* 3バンドバー */
+    .bars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(11, 13, 17, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .bar-item-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--text-sub);
+      margin-bottom: 5px;
+    }
+    .bar-track {
+      height: 5px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.09);
+      position: relative;
+      overflow: hidden;
+    }
+    .bar-track::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: rgba(255, 255, 255, 0.25);
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 3px;
+    }
+
+    /* 無料体験・高CVRオファー枠 */
+    .offer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .offer-card {
+      background: linear-gradient(135deg, rgba(28, 25, 22, 0.92) 0%, rgba(19, 22, 29, 0.94) 100%);
+      border: 1px solid var(--border-amber);
+      border-radius: 16px;
+      padding: 15px 16px;
+    }
+    .offer-badge {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #121418;
+      background: var(--amber);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .offer-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .offer-desc {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    /* 比較基準・選び方ガイド（オリジナル解説） */
+    .guide-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-top: 26px;
+    }
+    .guide-card h2 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .guide-card p {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      line-height: 1.75;
+      margin-bottom: 10px;
+    }
+    .guide-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .guide-points li {
+      font-size: 12.5px;
+      color: #DCE2EC;
+      background: rgba(11, 13, 17, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 10px;
+      padding: 10px 12px;
+      line-height: 1.6;
+    }
+    .guide-points strong {
+      color: var(--amber);
+      display: block;
+      margin-bottom: 2px;
+      font-size: 12.5px;
+    }
+
+    /* フッター・コンプラ注記・運営者情報＆プライバシーポリシー */
+    .disclaimer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .disclaimer h3 {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+    .legal-acc {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .legal-acc details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 13px;
+    }
+    .legal-acc summary {
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-sub);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .legal-acc summary::after {
+      content: "+";
+      font-family: var(--mono);
+      color: var(--amber);
+      font-size: 14px;
+    }
+    .legal-acc details[open] summary::after {
+      content: "−";
+    }
+    .legal-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+    .legal-body a {
+      color: var(--amber);
+      text-decoration: none;
+    }
+    .copy-note {
+      margin-top: 16px;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <div class="pr-bar">
+    <span class="pr-badge">PR</span>本ページはプロモーション（アフィリエイトリンク）を含みます
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand"><span class="brand-dot"></span>SOUND CHECK</div>
+        <div class="lufs-tag">-14.0 LUFS // AUTOEQ</div>
+      </div>
+      <h1>イヤホン音質比較・価格チェック</h1>
+      <p>動画で同じ音量（-14 LUFS）に揃えて聴き比べたモデルを、帯域データと特徴ごとにまとめています。</p>
+    </header>
+
+    <nav class="tabs" id="episodeTabs" aria-label="比較回切替"></nav>
+    <div id="episodeContent"></div>
+    <div id="bonusOffersSection"></div>
+
+    <section class="guide-card" aria-label="比較基準と選び方ガイド">
+      <div class="eyebrow">METHODOLOGY // 比較基準と失敗しない選び方</div>
+      <h2>なぜ「-14.0 LUFS 同一音量」で比較するのか？</h2>
+      <p>
+        人間の耳は「わずか1〜2dB音が大きいだけ」で迫力や解像感が上がったように錯覚します。SOUND CHECK では、AutoEq 公開測定データをもとに各モデルの周波数特性を再現したうえで、全モデルを厳密に <strong>-14.0 LUFS</strong> へ均一化し、音量差のバイアスを除いた純粋な音色バランスを比較しています。
+      </p>
+      <ul class="guide-points">
+        <li>
+          <strong>1. LOW（20〜250Hz）｜低音の量感とキレ</strong>
+          +2dB〜+5dB付近はEDM・ヒップホップで迫力が出る一方、中低域まで膨らむと声がこもりやすくなります。
+        </li>
+        <li>
+          <strong>2. VOCAL（1k〜4kHz）｜声の近さと歌詞の明瞭さ</strong>
+          0dB〜+1dB付近で自然なモデルほど、J-POPやラジオ・会議音声でも伴奏に埋もれず聴き取りやすくなります。
+        </li>
+        <li>
+          <strong>3. HIGH（6k〜16kHz）｜解像感 vs 聴き疲れしにくさ</strong>
+          プラス寄りはシンバルや空気感が鮮やかになり、マイナス寄りは長時間リスニングでも耳に刺さりにくい傾向があります。
+        </li>
+      </ul>
+    </section>
+
+    <footer class="disclaimer">
+      <h3>DISCLAIMER // 前提条件・ご注意</h3>
+      <p>
+        ・当チャンネルおよび本ページの帯域数値は、公開測定データベース（AutoEq）の測定値から算出したEQシミュレーション基準であり、実機録音ではありません。<br />
+        ・実際の聴こえ方は、装着状態・イヤーピース・再生環境・聴覚特性により個人差があります。<br />
+        ・各メーカーおよびブランドによる公式・公認・提供コンテンツではありません。価格は記事作成時の目安であり、最新価格はリンク先ストアにてご確認ください。
+      </p>
+
+      <div class="legal-acc">
+        <details>
+          <summary>運営者情報・公式チャンネル・お問い合わせ</summary>
+          <div class="legal-body">
+            ・運営メディア：SOUND CHECK（soundcheck_jp）<br />
+            ・運営内容：公開測定データ（AutoEq）を用いたイヤホン・ヘッドホン音質傾向の比較検証および購入検討ガイドの発信<br />
+            ・公式SNS：Instagram（@soundcheck_jp）／ TikTok ／ YouTube Shorts<br />
+            ・お問い合わせ：掲載情報の修正依頼やご質問は、公式Instagram（@soundcheck_jp）のDMよりご連絡ください。
+          </div>
+        </details>
+
+        <details>
+          <summary>プライバシーポリシー・広告（アフィリエイト）開示</summary>
+          <div class="legal-body">
+            ・当サイトは、Amazonアソシエイト・プログラム、楽天アフィリエイト、もしもアフィリエイト、A8.net 等のアフィリエイトプログラムに参加しており、適格販売・申込みにより紹介料を得る場合があります。<br />
+            ・商品・サービスの購入や申込みはリンク先の各事業者と直接行われるため、価格・在庫・解約条件・保証内容等は必ずリンク先公式サイトにてご確認ください。<br />
+            ・当サイトでは個人を特定する情報の収集は行っていませんが、リンク先提携ASP・ストアでは成果計測のためCookie等が利用される場合があります。
+          </div>
+        </details>
+      </div>
+
+      <p class="copy-note">&copy; 2026 SOUND CHECK. All data referenced from public AutoEq measurements.</p>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // ★ アフィリエイトリンク設定エリア（ゆうき編集用）
+    // 楽天アフィリエイト / もしもアフィリエイトで発行したURLを貼り付けるだけでOK！
+    // 空文字 "" のままだと「リンク準備中」表示になります。
+    // =========================================================================
+    const AFFILIATE_LINKS = {
+      // --- Vol.05: 2〜3万円台・ジャンル不問の万能3選 ---
+      sennheiser_mtw4: { rakuten: "", amazon: "" },
+
+      // --- Vol.04: 2万円前後・長時間でも疲れにくい3選 ---
+      nothing_ear:     { rakuten: "", amazon: "" },
+      liberty_4_pro:   { rakuten: "", amazon: "" },
+      linkbuds_s:      { rakuten: "", amazon: "" },
+
+      // --- Vol.03: 1.5万円前後・低音は強いがこもらない3選 ---
+      nothing_ear_a:   { rakuten: "", amazon: "" },
+
+      // --- Vol.02: 3万円前後ハイエンド5強 ---
+      airpods_pro_2:   { rakuten: "", amazon: "" },
+      wf_1000xm5:      { rakuten: "", amazon: "" },
+      bose_qc_ultra:   { rakuten: "", amazon: "" },
+      jbl_tour_pro_3:  { rakuten: "", amazon: "" },
+      eah_az100:       { rakuten: "", amazon: "" },
+
+      // --- Vol.01 / Vol.03 共通: 1万円台モデル ---
+      liberty_4_nc:    { rakuten: "", amazon: "" },
+      earfun_air_pro4: { rakuten: "", amazon: "" },
+      wf_c700n:        { rakuten: "", amazon: "" },
+    };
+
+    // =========================================================================
+    // ★ 高成約率「無料体験・レンタル」オファー設定エリア（URLを入れると自動表示！）
+    // Amazon Music Unlimited / Audible / Rentio 等のASPリンクを貼るだけでOK
+    // =========================================================================
+    const BONUS_OFFERS = [
+      {
+        badge: "FREE TRIAL // ロスレス試聴",
+        title: "Amazon Music Unlimited（初回無料体験）",
+        desc: "イヤホンの本当の実力を引き出すならロスレス・ハイレゾ音源がおすすめ。無料期間中に解約すれば料金はかかりません。",
+        cta: "無料体験の対象かチェックする",
+        url: "",
+      },
+      {
+        badge: "FREE TRIAL // 聴く読書",
+        title: "Audible（初回無料体験）",
+        desc: "通勤・通学・ランニング中に耳が疲れにくいイヤホンで聴く読書を体験。声の聴きやすさチェックにも最適です。",
+        cta: "無料体験の詳細を見る",
+        url: "",
+      },
+      {
+        badge: "RENTAL // 買う前に実機でお試し",
+        title: "Rentio（ハイエンドイヤホンお試しレンタル）",
+        desc: "3万円クラスの購入で失敗したくない人向け。自宅や通勤電車で数日試してから購入判断できます。",
+        cta: "レンタル対象機種を見る",
+        url: "",
+      },
+    ];
+
+    const EPISODES = [
+      {
+        id: "vol05_allrounder_30k",
+        vol: "VOL.05 // ¥30,000 CLASS",
+        tabTitle: "2〜3万円台 万能3選",
+        verdictEyebrow: "CONCLUSION // 今回の結論",
+        verdictLead: "ジャンルを選ばず1台で済ませるなら",
+        recommendedKey: "airpods_pro_2",
+        recommendedName: "Apple AirPods Pro 2",
+        recommendedMeta: "03 · 約3.5万円 · 全帯域フラット基準（偏差最小）",
+        reasons: [
+          "低域(-0.1dB)から高域(0.0dB)まで誇張が少なく、どのジャンルでも破綻しない",
+          "ベース・鍵盤・打楽器の距離感が自然で、気分や曲調が変わっても違和感ゼロ",
+        ],
+        caveat: "※濃厚な低音と華やかな迫力なら 01（Sennheiser MOMENTUM TW 4）、温かみ重視のAndroid派なら 02（Sony WF-1000XM5）向き",
+        models: [
+          {
+            key: "sennheiser_mtw4",
+            idx: "01",
+            name: "Sennheiser MOMENTUM TW 4",
+            price: "約3.4万円",
+            color: "#89A8B8",
+            trait: "豊かな重低音(+3.4dB)と華やかな高域(+1.1dB)で、ノリ良く鳴る濃密サウンド",
+            low: 3.4, vocal: -0.2, high: 1.1,
+            recommended: false,
+          },
+          {
+            key: "wf_1000xm5",
+            idx: "02",
+            name: "Sony WF-1000XM5",
+            price: "約3.0万円",
+            color: "#CBB799",
+            trait: "厚みある低域(+2.6dB)と刺さりにくい高域(-1.7dB)、上品で安心感のある音作り",
+            low: 2.6, vocal: -0.1, high: -1.7,
+            recommended: false,
+          },
+          {
+            key: "airpods_pro_2",
+            idx: "03",
+            name: "Apple AirPods Pro 2",
+            price: "約3.5万円",
+            color: "#FFB37B",
+            trait: "低域(-0.1dB)〜高域(0.0dB)まで誇張ゼロ、どのジャンルも自然にこなす王道万能型",
+            low: -0.1, vocal: -1.1, high: 0.0,
+            recommended: true,
+          },
+        ],
+      },
+      {
+        id: "vol04_non_fatigue_20k",
+        vol: "VOL.04 // AROUND ¥20,000",
+        tabTitle: "2万円前後 疲れにくい3選",
+        verdictEyebrow: "CONCLUSION // 今回の結論",
+        verdictLead: "仕事・読書で長時間聴き流すなら",
+        recommendedKey: "linkbuds_s",
+        recommendedName: "Sony LinkBuds S",
+        recommendedMeta: "03 · 約2.0万円 · 高域ロールオフ×温かみ中域",
+        reasons: [
+          "耳に刺さりやすい6k–16kHzを穏やかに抑え(-5.1dB)、長時間でも痛くならない",
+          "声の帯域(+0.8dB)と温かな低域(+2.1dB)が自然で、BGM聴き流しに最適",
+        ],
+        caveat: "※キラキラしたシャープな解像感を求めるなら 01（Nothing Ear）、迫力両立なら 02（Anker Liberty 4 Pro）向き",
+        models: [
+          {
+            key: "nothing_ear",
+            idx: "01",
+            name: "Nothing Ear",
+            price: "約2.2万円",
+            color: "#89A8B8",
+            trait: "輪郭シャープで明瞭、ただ中高域のピーク(+4.2dB)はやや刺激的",
+            low: 1.4, vocal: -0.3, high: -2.7,
+            recommended: false,
+          },
+          {
+            key: "liberty_4_pro",
+            idx: "02",
+            name: "Anker Liberty 4 Pro",
+            price: "約2.0万円",
+            color: "#CBB799",
+            trait: "刺激を抑えた素直な中高域と、厚みのある豊かな低域バランス",
+            low: 3.1, vocal: -0.6, high: -0.4,
+            recommended: false,
+          },
+          {
+            key: "linkbuds_s",
+            idx: "03",
+            name: "Sony LinkBuds S",
+            price: "約2.0万円",
+            color: "#FFB37B",
+            trait: "刺さる高域(-5.1dB)を優しく抑え、何時間聴いても耳が疲れにくい",
+            low: 2.1, vocal: 0.8, high: -5.1,
+            recommended: true,
+          },
+        ],
+      },
+      {
+        id: "vol03_tight_bass_15k",
+        vol: "VOL.03 // AROUND ¥15,000",
+        tabTitle: "1.5万円前後 低音キレ3選",
+        verdictEyebrow: "CONCLUSION // 今回の結論",
+        verdictLead: "低音の迫力とキレを両立するなら",
+        recommendedKey: "nothing_ear_a",
+        recommendedName: "Nothing Ear (a)",
+        recommendedMeta: "03 · 約1.5万円 · タイト重低音×高分離",
+        reasons: [
+          "サブベース(+2.3dB)に芯がありつつ中低域の膨らみを抑え、キックがこもらない",
+          "ボーカル帯域(0.0dB)が低音に飲まれず、高速ビートでも輪郭がくっきり",
+        ],
+        caveat: "※重低音の量感そのものを最優先なら 01（Anker Liberty 4 NC）、スッキリ派なら 02（EarFun Air Pro 4）向き",
+        models: [
+          {
+            key: "liberty_4_nc",
+            idx: "01",
+            name: "Anker Liberty 4 NC",
+            price: "約1.3万円",
+            color: "#89A8B8",
+            trait: "重低音の量感は最大級、中低域も厚くやや膨らむ鳴り",
+            low: 5.2, vocal: -1.7, high: -0.8,
+            recommended: false,
+          },
+          {
+            key: "earfun_air_pro4",
+            idx: "02",
+            name: "EarFun Air Pro 4",
+            price: "約1.0万円",
+            color: "#CBB799",
+            trait: "こもりゼロで超クリーン、ただ低域の迫力は控えめ",
+            low: 0.6, vocal: 0.9, high: -0.7,
+            recommended: false,
+          },
+          {
+            key: "nothing_ear_a",
+            idx: "03",
+            name: "Nothing Ear (a)",
+            price: "約1.5万円",
+            color: "#FFB37B",
+            trait: "芯のある重低音と締まりを両立、高速ビートでも濁らない",
+            low: 2.0, vocal: 0.0, high: -3.1,
+            recommended: true,
+          },
+        ],
+      },
+      {
+        id: "vol02_flagship_30k",
+        vol: "VOL.02 // 2026 WINTER",
+        tabTitle: "3万円前後ハイエンド5強",
+        verdictEyebrow: "CONCLUSION // 今回の結論",
+        verdictLead: "解像感と音の広がりで選ぶなら",
+        recommendedKey: "eah_az100",
+        recommendedName: "Technics EAH-AZ100",
+        recommendedMeta: "05 · 約3.5万円 · 磁性流体×高解像",
+        reasons: [
+          "低域(+2.7dB)のキレと高域(+4.2dB)の抜けが両立し、楽器の分離感が別格",
+          "打楽器の立ち上がりから余韻の消え際まで、空間の見通しが極めてクリア",
+        ],
+        caveat: "※長時間でも刺さらない万能フラット派なら 01（AirPods Pro 2）か 02（WF-1000XM5）、圧倒的な重低音重視なら 03（Bose QC Ultra）向き",
+        models: [
+          {
+            key: "airpods_pro_2",
+            idx: "01",
+            name: "Apple AirPods Pro 2",
+            price: "約3.5万円",
+            color: "#9FB3C2",
+            trait: "誇張の少ないフラット寄りで、ジャンルを選ばない万能バランス",
+            low: -0.1, vocal: -1.1, high: 0.0,
+            recommended: false,
+          },
+          {
+            key: "wf_1000xm5",
+            idx: "02",
+            name: "Sony WF-1000XM5",
+            price: "約3.0万円",
+            color: "#CBB799",
+            trait: "厚みのある低域と滑らかな中域、高域が刺さりにくく上品",
+            low: 2.6, vocal: -0.1, high: -1.7,
+            recommended: false,
+          },
+          {
+            key: "bose_qc_ultra",
+            idx: "03",
+            name: "Bose QC Ultra Earbuds",
+            price: "約3.2万円",
+            color: "#89A8B8",
+            trait: "5強最大の重低音パンチと押し出し感、迫力あるリスニング体験",
+            low: 3.6, vocal: 0.6, high: -2.3,
+            recommended: false,
+          },
+          {
+            key: "jbl_tour_pro_3",
+            idx: "04",
+            name: "JBL Tour Pro 3",
+            price: "約3.3万円",
+            color: "#D9A78B",
+            trait: "引き締まった低域と煌びやかに抜ける高域、華やかなライブ感",
+            low: 0.1, vocal: -0.4, high: 2.5,
+            recommended: false,
+          },
+          {
+            key: "eah_az100",
+            idx: "05",
+            name: "Technics EAH-AZ100",
+            price: "約3.5万円",
+            color: "#FFB37B",
+            trait: "深い低域のキレと圧倒的な高域解像感、楽器分離と音の広がりが別格",
+            low: 2.7, vocal: -1.9, high: 4.2,
+            recommended: true,
+          },
+        ],
+      },
+      {
+        id: "vol01_vocal_10k",
+        vol: "VOL.01 // UNDER ¥15,000",
+        tabTitle: "1万円台 声重視3機種",
+        verdictEyebrow: "CONCLUSION // 今回の結論",
+        verdictLead: "声と歌詞を重視するなら",
+        recommendedKey: "wf_c700n",
+        recommendedName: "Sony WF-C700N",
+        recommendedMeta: "03 · 約1.3万円 · 1k–4kHz ボーカル明瞭",
+        reasons: [
+          "1k–4kHzが自然で、声と歌詞が伴奏に埋もれず前に浮かぶ",
+          "高域の刺さりが少なく、長時間でも聴き疲れしにくい",
+        ],
+        caveat: "※重低音の迫力最優先なら 01（Anker Liberty 4 NC）向き",
+        models: [
+          {
+            key: "liberty_4_nc",
+            idx: "01",
+            name: "Anker Liberty 4 NC",
+            price: "約1.3万円",
+            color: "#89A8B8",
+            trait: "厚みのある低域で迫力重視、声はやや一歩後ろ",
+            low: 5.2, vocal: -1.7, high: -0.8,
+            recommended: false,
+          },
+          {
+            key: "earfun_air_pro4",
+            idx: "02",
+            name: "EarFun Air Pro 4",
+            price: "約1.0万円",
+            color: "#CBB799",
+            trait: "締まった低域と高い分離感、クリアで見通し良好",
+            low: 0.4, vocal: 0.8, high: 0.4,
+            recommended: false,
+          },
+          {
+            key: "wf_c700n",
+            idx: "03",
+            name: "Sony WF-C700N",
+            price: "約1.3万円",
+            color: "#FFB37B",
+            trait: "声と歌詞が自然に前へ浮かび、高域も刺さりにくい",
+            low: 0.9, vocal: 0.2, high: -2.1,
+            recommended: true,
+          },
+        ],
+      },
+    ];
+
+    function resolveInitialEpId() {
+      const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+      if (hash) {
+        const hit = EPISODES.find((e) => e.id.toLowerCase().startsWith(hash));
+        if (hit) return hit.id;
+      }
+      return EPISODES[0].id;
+    }
+
+    let activeEpId = resolveInitialEpId();
+
+    function fmtDb(v) {
+      return (v >= 0 ? "+" : "") + v.toFixed(1) + "dB";
+    }
+    function pctDb(v) {
+      return Math.max(8, Math.min(100, ((v + 6) / 12) * 100));
+    }
+
+    function renderButtons(modelKey, compact = false) {
+      const links = AFFILIATE_LINKS[modelKey] || { rakuten: "", amazon: "" };
+      const subCls = compact ? " btn-sub" : "";
+      const rHtml = links.rakuten
+        ? `<a class="btn btn-rakuten${subCls}" href="${links.rakuten}" target="_blank" rel="noopener noreferrer sponsored">楽天で価格を見る</a>`
+        : `<span class="btn btn-rakuten${subCls} disabled">楽天リンク準備中</span>`;
+      const aHtml = links.amazon
+        ? `<a class="btn btn-amazon${subCls}" href="${links.amazon}" target="_blank" rel="noopener noreferrer sponsored">Amazonで見る</a>`
+        : `<span class="btn btn-amazon${subCls} disabled">Amazonリンク準備中</span>`;
+      return `<div class="btn-row">${rHtml}${aHtml}</div>`;
+    }
+
+    function render() {
+      const tabsEl = document.getElementById("episodeTabs");
+      tabsEl.innerHTML = EPISODES.map(
+        (ep) => `
+        <button class="tab-btn ${ep.id === activeEpId ? "active" : ""}" data-id="${ep.id}">
+          <span class="tab-vol">${ep.vol}</span>
+          <span class="tab-title">${ep.tabTitle}</span>
+        </button>`
+      ).join("");
+
+      tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeEpId = btn.dataset.id;
+          render();
+        });
+      });
+
+      const ep = EPISODES.find((e) => e.id === activeEpId) || EPISODES[0];
+      const contentEl = document.getElementById("episodeContent");
+
+      const tableRows = ep.models
+        .map(
+          (m) => `
+          <tr class="${m.recommended ? "is-rec" : ""}">
+            <td class="td-model">${m.idx}. ${m.name}${m.recommended ? '<span class="rec-pill">推し</span>' : ""}</td>
+            <td class="td-price">${m.price}</td>
+            <td class="td-num">${fmtDb(m.low)}</td>
+            <td class="td-num">${fmtDb(m.vocal)}</td>
+            <td class="td-num">${fmtDb(m.high)}</td>
+          </tr>`
+        )
+        .join("");
+
+      const cards = ep.models
+        .map(
+          (m) => `
+          <article class="model-card ${m.recommended ? "is-rec" : ""}">
+            <div class="mc-top">
+              <div class="mc-idx-name">
+                <span class="mc-idx" style="color:${m.color}">${m.idx}</span>
+                <span class="mc-name">${m.name}${m.recommended ? '<span class="rec-pill">★ 推し</span>' : ""}</span>
+              </div>
+              <span class="mc-price">${m.price}</span>
+            </div>
+            <p class="mc-trait">${m.trait}</p>
+            <div class="bars">
+              <div>
+                <div class="bar-item-top"><span>LOW</span><span>${fmtDb(m.low)}</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pctDb(m.low)}%;background:${m.color}"></div></div>
+              </div>
+              <div>
+                <div class="bar-item-top"><span>VOCAL</span><span>${fmtDb(m.vocal)}</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pctDb(m.vocal)}%;background:${m.color}"></div></div>
+              </div>
+              <div>
+                <div class="bar-item-top"><span>HIGH</span><span>${fmtDb(m.high)}</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pctDb(m.high)}%;background:${m.color}"></div></div>
+              </div>
+            </div>
+            ${renderButtons(m.key, true)}
+          </article>`
+        )
+        .join("");
+
+      contentEl.innerHTML = `
+        <section class="verdict-card">
+          <div class="eyebrow">${ep.verdictEyebrow}</div>
+          <div class="verdict-lead">${ep.verdictLead}</div>
+          <div class="verdict-name">${ep.recommendedName}</div>
+          <div class="verdict-meta">${ep.recommendedMeta}</div>
+          <ul class="reason-list">
+            ${ep.reasons.map((r, i) => `<li><span class="reason-num">0${i + 1}</span><span>${r}</span></li>`).join("")}
+          </ul>
+          <div class="caveat-box">
+            <span class="caveat-label">ALT CHOICE // こんな人は別モデルも</span>
+            ${ep.caveat}
+          </div>
+          ${renderButtons(ep.recommendedKey, false)}
+        </section>
+
+        <div class="sec-head">
+          <h2>帯域バランス一覧比較</h2>
+          <span>AUTOEQ SIM (dB)</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>MODEL</th>
+                <th>PRICE</th>
+                <th>LOW</th>
+                <th>VOCAL</th>
+                <th>HIGH</th>
+              </tr>
+            </thead>
+            <tbody>${tableRows}</tbody>
+          </table>
+        </div>
+
+        <div class="sec-head">
+          <h2>各モデル詳細・価格チェック</h2>
+          <span>${ep.models.length} MODELS</span>
+        </div>
+        <div class="model-list">${cards}</div>
+      `;
+
+      const activeOffers = BONUS_OFFERS.filter((o) => o.url && o.url.trim() !== "");
+      const offersEl = document.getElementById("bonusOffersSection");
+      if (activeOffers.length > 0) {
+        offersEl.innerHTML = `
+          <div class="sec-head">
+            <h2>音質を最大限に活かす無料体験・お試し</h2>
+            <span>RECOMMENDED</span>
+          </div>
+          <div class="offer-list">
+            ${activeOffers
+              .map(
+                (o) => `
+              <article class="offer-card">
+                <span class="offer-badge">${o.badge}</span>
+                <div class="offer-title">${o.title}</div>
+                <p class="offer-desc">${o.desc}</p>
+                <a class="btn btn-rakuten" href="${o.url}" target="_blank" rel="noopener noreferrer sponsored">${o.cta}</a>
+              </article>`
+              )
+              .join("")}
+          </div>
+        `;
+      } else {
+        offersEl.innerHTML = "";
+      }
+    }
+
+    render();
+  </script>
+</body>
+</html>
