@@ -1,0 +1,37 @@
+name: CI Validate Data & Build
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ETL verification (fallback mode)
+        run: |
+          python scripts/detect_deals.py
+          python scripts/build_public_json.py
+          python scripts/validate_data.py
+          python scripts/build_site.py --check
+
+      - name: Run automated pipeline tests
+        run: python -m unittest discover -s scripts -p "test_*.py" -v

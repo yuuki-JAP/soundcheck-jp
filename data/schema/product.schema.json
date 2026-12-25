@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yuuki-jap.github.io/soundcheck-jp/schema/product.schema.json",
+  "title": "SOUND CHECK Audio Product",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "brand",
+    "category",
+    "price_jpy",
+    "sound_tags",
+    "specs",
+    "links",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": { "type": "string", "minLength": 2 },
+    "brand": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": ["tws", "headphone", "open_ear", "iem", "dac", "speaker"]
+    },
+    "release_date": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "price_jpy": { "type": "integer", "minimum": 500, "maximum": 500000 },
+    "msrp_jpy": { "type": ["integer", "null"], "minimum": 500, "maximum": 500000 },
+    "discount_rate": { "type": "number", "minimum": 0, "maximum": 95 },
+    "drop_from_avg_pct": { "type": "number", "minimum": -100, "maximum": 95 },
+    "is_all_time_low": { "type": "boolean" },
+    "in_stock": { "type": "boolean" },
+    "discontinued": { "type": "boolean" },
+    "successor_id": { "type": ["string", "null"] },
+    "sound_tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "bass_boost",
+          "tight_bass",
+          "vocal_forward",
+          "flat",
+          "v_shape",
+          "hi_res_detail",
+          "non_fatigue",
+          "warm",
+          "wide_stage",
+          "open_airy"
+        ]
+      }
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["pop", "rock", "edm", "hiphop", "jazz", "classical", "funk", "rnb", "acoustic", "workout"]
+      }
+    },
+    "summary": { "type": "string" },
+    "caveat": { "type": "string" },
+    "episodes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "search_keyword": { "type": "string" },
+    "specs": {
+      "type": "object",
+      "required": ["driver", "codecs", "anc", "multipoint", "battery_hours", "weight_g"],
+      "properties": {
+        "form_factor": { "type": "string" },
+        "driver": { "type": "string" },
+        "codecs": { "type": "array", "items": { "type": "string" } },
+        "anc": { "type": "boolean" },
+        "multipoint": { "type": "boolean" },
+        "battery_hours": { "type": "number", "minimum": 0, "maximum": 200 },
+        "battery_total_hours": { "type": ["number", "null"], "minimum": 0, "maximum": 300 },
+        "weight_g": { "type": "number", "minimum": 1, "maximum": 800 },
+        "waterproof": { "type": "string" }
+      }
+    },
+    "measurements": {
+      "type": ["object", "null"],
+      "properties": {
+        "source": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "three_band_db": {
+          "type": "object",
+          "required": ["low", "vocal", "high"],
+          "properties": {
+            "low": { "type": "number" },
+            "vocal": { "type": "number" },
+            "high": { "type": "number" }
+          }
+        },
+        "fr_curve": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["freq", "db"],
+            "properties": {
+              "freq": { "type": "number" },
+              "db": { "type": "number" }
+            }
+          }
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "personas": { "type": "array", "items": { "type": "string" } },
+        "iphone_fit": { "type": "string" },
+        "rarity": { "type": "string" },
+        "style_vibe": { "type": "string" },
+        "ease_of_use": { "type": "string" },
+        "practical": {
+          "type": "object",
+          "properties": {
+            "sound_leak": { "type": "string" },
+            "glasses_fit": { "type": "string" },
+            "weight_feel": { "type": "string" }
+          }
+        }
+      }
+    },
+    "links": {
+      "type": "object",
+      "required": ["official", "rakuten_affiliate", "amazon_affiliate"],
+      "properties": {
+        "official": { "type": "string" },
+        "official_affiliate": { "type": "string" },
+        "official_affiliate_label": { "type": "string" },
+        "official_affiliate_pixel": { "type": "string" },
+        "rakuten_affiliate": { "type": "string" },
+        "rakuten_affiliate_pixel": { "type": "string" },
+        "rakuten_search_url": { "type": "string" },
+        "amazon_affiliate": { "type": "string" },
+        "rental_affiliate": { "type": "string" }
+      }
+    },
+    "price_source": { "type": "string" },
+    "updated_at": { "type": "string" }
+  }
+}

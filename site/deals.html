@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="VdZFZMi7k6__9YteEYvCcLy8Jue6YmK_NNMEVsXJgZ8" />
+  <title>値下げ・お買い得オーディオ一覧 | SOUND CHECK</title>
+  <meta name="description" content="参考定価比10% OFF以上・直近30日平均比下落・観測最安値のイヤホン・ヘッドホンを毎日自動抽出。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SOUND CHECK HUB" />
+  <meta property="og:title" content="値下げ・お買い得オーディオ一覧 | SOUND CHECK HUB" />
+  <meta property="og:description" content="参考価格比の割引率と価格推移から今狙い目のイヤホン・ヘッドホンを自動ピックアップ。" />
+  <meta property="og:url" content="https://yuuki-jap.github.io/soundcheck-jp/deals.html" />
+  <meta property="og:image" content="https://yuuki-jap.github.io/soundcheck-jp/assets/ogp-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./js/analytics.js" defer></script>
+  <script src="./js/utm.js" defer></script>
+  <script src="./js/deals.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand-link" data-preserve-utm>
+        <span class="brand-mark">SC</span>
+        <span>SOUND CHECK</span>
+        <span class="brand-sub">HUB</span>
+      </a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="./" class="nav-link" data-preserve-utm>カタログ</a>
+        <a href="./compare.html" class="nav-link" data-preserve-utm>3機種比較</a>
+        <a href="./deals.html" class="nav-link is-active" data-preserve-utm>値下げ・お得</a>
+        <a href="./about.html" class="nav-link" data-preserve-utm>基準・運営</a>
+      </nav>
+      <div class="header-right">
+        <button type="button" class="sound-toggle-btn" data-sound-toggle aria-pressed="false">Sound: OFF</button>
+        <span id="meta-updated" class="updated-pill">データ更新中...</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="pr-notice-bar">
+    <div class="container pr-notice-inner">
+      <span class="pr-tag">PR</span>
+      <span>本ページはアフィリエイト広告を利用しています。割引率・価格は更新時点の参考情報であり、最新の販売価格・在庫はリンク先ショップでご確認ください。</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="./" data-preserve-utm>ホーム</a>
+      <span>/</span>
+      <span>値下げ・お得一覧</span>
+    </nav>
+
+    <section class="hero" style="padding-top:10px;padding-bottom:20px;">
+      <div class="hero-eyebrow">AUTOMATED PRICE DROP DETECTOR</div>
+      <h1 class="hero-title" style="font-size:clamp(24px,3.6vw,36px);">今狙い目の値下げ・お買い得オーディオ</h1>
+      <p class="hero-lead">参考定価比 10% OFF 以上・30日平均比 5% 以上下落・観測最安値更新のいずれかに該当したモデルを自動ランキング。</p>
+      <div class="chip-row" id="deal-cat-tabs" role="group" aria-label="お得カテゴリ切替">
+        <button type="button" class="pill is-active" data-deal-cat="all">すべて</button>
+        <button type="button" class="pill" data-deal-cat="tws">完全ワイヤレス</button>
+        <button type="button" class="pill" data-deal-cat="headphone">ヘッドホン</button>
+        <button type="button" class="pill" data-deal-cat="iem">有線IEM</button>
+        <button type="button" class="pill" data-deal-cat="open_ear">オープンイヤー</button>
+      </div>
+    </section>
+
+    <div class="results-toolbar">
+      <div class="results-count" id="deals-count">読み込み中...</div>
+      <a href="./compare.html" class="btn btn-sm" data-preserve-utm>3機種FR比較へ →</a>
+    </div>
+
+    <div id="deals-grid" class="product-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>自動判定ロジック</h3>
+        <p>日次バッチにより価格履歴を蓄積し、①参考定価比10% OFF以上、②30日平均比5%下落、③観測最安値の3基準で自動抽出しています。</p>
+      </div>
+      <div class="footer-col">
+        <h3>免責事項</h3>
+        <p>セールの終了・ポイント還元条件の変更・在庫切れにより、リンク先の価格が本ページの表示と異なる場合があります。</p>
+      </div>
+      <div class="footer-col">
+        <h3>サイト情報・法務</h3>
+        <div class="footer-links">
+          <a href="./" data-preserve-utm>カタログトップ</a>
+          <a href="./about.html" data-preserve-utm>運営者情報・評価基準</a>
+          <a href="./privacy.html" data-preserve-utm>プライバシーポリシー</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

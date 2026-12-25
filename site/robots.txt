@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuuki-jap.github.io/soundcheck-jp/sitemap.xml

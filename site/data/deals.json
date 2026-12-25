@@ -1,0 +1,1357 @@
+{
+  "generated_at": "2026-12-24T02:42:39+09:00",
+  "total_catalog": 116,
+  "deal_count": 57,
+  "deals": [
+    {
+      "id": "denon-perl-pro",
+      "name": "Denon PerL Pro",
+      "brand": "Denon",
+      "category": "tws",
+      "price_jpy": 32800,
+      "msrp_jpy": 57200,
+      "avg_30d_jpy": 32800,
+      "min_history_jpy": 32800,
+      "discount_rate": 42.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 24400,
+      "reasons": [
+        "参考価格比 42.7% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "wide_stage"
+      ],
+      "summary": "高域+4.9dBの圧倒的な抜け感と医療技術応用のパーソナライズ機能。弦楽器・ピアノの繊細な倍音が澄み渡る。"
+    },
+    {
+      "id": "yamaha-tw-e7b",
+      "name": "Yamaha TW-E7B",
+      "brand": "Yamaha",
+      "category": "tws",
+      "price_jpy": 19800,
+      "msrp_jpy": 29700,
+      "avg_30d_jpy": 19800,
+      "min_history_jpy": 19800,
+      "discount_rate": 33.3,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 9900,
+      "reasons": [
+        "参考価格比 33.3% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "warm",
+        "non_fatigue"
+      ],
+      "summary": "楽器メーカーYAMAHAならではの「TRUE SOUND」設計。小音量でも耳に優しくバランスを保つリスニングケア搭載。"
+    },
+    {
+      "id": "sennheiser-momentum-tw-4",
+      "name": "Sennheiser MOMENTUM TW 4",
+      "brand": "Sennheiser",
+      "category": "tws",
+      "price_jpy": 34200,
+      "msrp_jpy": 49940,
+      "avg_30d_jpy": 34200,
+      "min_history_jpy": 34200,
+      "discount_rate": 31.5,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 15740,
+      "reasons": [
+        "参考価格比 31.5% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape",
+        "wide_stage"
+      ],
+      "summary": "豊かな重低音(+3.4dB)と華やかな高域(+1.1dB)で、どの曲もグルーヴィーかつ濃密に鳴らすリスニング名機。"
+    },
+    {
+      "id": "sennheiser-momentum-4-wireless",
+      "name": "Sennheiser MOMENTUM 4 Wireless",
+      "brand": "Sennheiser",
+      "category": "headphone",
+      "price_jpy": 39800,
+      "msrp_jpy": 54890,
+      "avg_30d_jpy": 39800,
+      "min_history_jpy": 39800,
+      "discount_rate": 27.5,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 15090,
+      "reasons": [
+        "参考価格比 27.5% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "wide_stage",
+        "hi_res_detail"
+      ],
+      "summary": "最大60時間再生の化け物バッテリーと42mmドライバによる濃密かつ立体的なハイファイサウンド。"
+    },
+    {
+      "id": "sony-wf-c700n",
+      "name": "Sony WF-C700N",
+      "brand": "Sony",
+      "category": "tws",
+      "price_jpy": 12800,
+      "msrp_jpy": 17600,
+      "avg_30d_jpy": 12800,
+      "min_history_jpy": 12800,
+      "discount_rate": 27.3,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4800,
+      "reasons": [
+        "参考価格比 27.3% OFF"
+      ],
+      "sound_tags": [
+        "vocal_forward",
+        "non_fatigue"
+      ],
+      "summary": "1k–4kHzが自然で声と歌詞がスッと前へ浮かぶ。片耳4.6gの軽さと優しい高域で毎日使いやすいソニー入門機。"
+    },
+    {
+      "id": "sony-wf-1000xm5",
+      "name": "Sony WF-1000XM5",
+      "brand": "Sony",
+      "category": "tws",
+      "price_jpy": 30800,
+      "msrp_jpy": 41800,
+      "avg_30d_jpy": 30800,
+      "min_history_jpy": 30800,
+      "discount_rate": 26.3,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 11000,
+      "reasons": [
+        "参考価格比 26.3% OFF"
+      ],
+      "sound_tags": [
+        "warm",
+        "bass_boost",
+        "non_fatigue"
+      ],
+      "summary": "厚みのある低域と滑らかな中域、高域が刺さりにくく上品で聴き疲れしにくい王道フラッグシップ。"
+    },
+    {
+      "id": "sennheiser-hd-660s2",
+      "name": "Sennheiser HD 660S2",
+      "brand": "Sennheiser",
+      "category": "headphone",
+      "price_jpy": 72000,
+      "msrp_jpy": 96800,
+      "avg_30d_jpy": 72000,
+      "min_history_jpy": 72000,
+      "discount_rate": 25.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 24800,
+      "reasons": [
+        "参考価格比 25.6% OFF"
+      ],
+      "sound_tags": [
+        "wide_stage",
+        "warm",
+        "hi_res_detail"
+      ],
+      "summary": "開放型HD 600シリーズの伝統に深いサブベースを加えた名機。自然で広がりのある音場と滑らかなボーカルが魅力。"
+    },
+    {
+      "id": "sony-linkbuds-s",
+      "name": "Sony LinkBuds S",
+      "brand": "Sony",
+      "category": "tws",
+      "price_jpy": 19800,
+      "msrp_jpy": 26400,
+      "avg_30d_jpy": 19800,
+      "min_history_jpy": 19800,
+      "discount_rate": 25.0,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 6600,
+      "reasons": [
+        "参考価格比 25.0% OFF"
+      ],
+      "sound_tags": [
+        "non_fatigue",
+        "vocal_forward",
+        "warm"
+      ],
+      "summary": "耳に刺さる高域(-5.1dB)を優しく抑え、片耳4.8gの超軽量ボディと合わせて何時間聴いても疲れにくい1台。"
+    },
+    {
+      "id": "sony-wh-1000xm5",
+      "name": "Sony WH-1000XM5",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 44800,
+      "msrp_jpy": 59400,
+      "avg_30d_jpy": 44800,
+      "min_history_jpy": 44800,
+      "discount_rate": 24.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 14600,
+      "reasons": [
+        "参考価格比 24.6% OFF"
+      ],
+      "sound_tags": [
+        "warm",
+        "bass_boost",
+        "non_fatigue"
+      ],
+      "summary": "業界トップクラスの静寂ノイキャンと厚みある低域(+3.1dB)・マイルドな高域。長時間作業の王道フラッグシップ。"
+    },
+    {
+      "id": "akg-k701",
+      "name": "AKG K701",
+      "brand": "AKG",
+      "category": "headphone",
+      "price_jpy": 22800,
+      "msrp_jpy": 29800,
+      "avg_30d_jpy": 22800,
+      "min_history_jpy": 22800,
+      "discount_rate": 23.5,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 7000,
+      "reasons": [
+        "参考価格比 23.5% OFF"
+      ],
+      "sound_tags": [
+        "wide_stage",
+        "vocal_forward",
+        "hi_res_detail"
+      ],
+      "summary": "白く美しいデザインと広大で透明な音場で長年愛される開放型ヘッドホンの名機。女性ボーカルや弦楽器が絶品。"
+    },
+    {
+      "id": "jbl-tour-pro-3",
+      "name": "JBL Tour Pro 3",
+      "brand": "JBL",
+      "category": "tws",
+      "price_jpy": 33000,
+      "msrp_jpy": 42900,
+      "avg_30d_jpy": 33000,
+      "min_history_jpy": 33000,
+      "discount_rate": 23.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 9900,
+      "reasons": [
+        "参考価格比 23.1% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "tight_bass"
+      ],
+      "summary": "ハイブリッドドライバによる締まった低域と煌びやかに抜ける高域(+2.5dB)。トランスミッター機能付きケースも唯一無二。"
+    },
+    {
+      "id": "bose-qc-ultra-earbuds",
+      "name": "Bose QC Ultra Earbuds",
+      "brand": "Bose",
+      "category": "tws",
+      "price_jpy": 31900,
+      "msrp_jpy": 39600,
+      "avg_30d_jpy": 31900,
+      "min_history_jpy": 31900,
+      "discount_rate": 19.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 7700,
+      "reasons": [
+        "参考価格比 19.4% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "warm",
+        "non_fatigue"
+      ],
+      "summary": "サブベース+5.2dBの圧倒的な沈み込みと最強クラスのノイキャン。重低音とボーカルの聴きやすさを両立。"
+    },
+    {
+      "id": "sony-wh-ch720n",
+      "name": "Sony WH-CH720N",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 17800,
+      "msrp_jpy": 22000,
+      "avg_30d_jpy": 17800,
+      "min_history_jpy": 17800,
+      "discount_rate": 19.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4200,
+      "reasons": [
+        "参考価格比 19.1% OFF"
+      ],
+      "sound_tags": [
+        "v_shape",
+        "bass_boost"
+      ],
+      "summary": "ノイキャン搭載ヘッドホン史上最軽量クラス192g。低域(+3.1dB)と高域(+1.6dB)のノリ良いドンシャリ型。"
+    },
+    {
+      "id": "technics-eah-az80",
+      "name": "Technics EAH-AZ80",
+      "brand": "Technics",
+      "category": "tws",
+      "price_jpy": 29800,
+      "msrp_jpy": 36630,
+      "avg_30d_jpy": 29800,
+      "min_history_jpy": 29800,
+      "discount_rate": 18.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 6830,
+      "reasons": [
+        "参考価格比 18.6% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "wide_stage",
+        "bass_boost"
+      ],
+      "summary": "豊かな低域と澄んだ高域(+2.0dB)で立体的な音場を描く定番機。3台同時マルチポイント対応で仕事にも万能。"
+    },
+    {
+      "id": "bowers-wilkins-px7-s2e",
+      "name": "Bowers & Wilkins Px7 S2e",
+      "brand": "Bowers & Wilkins",
+      "category": "headphone",
+      "price_jpy": 49500,
+      "msrp_jpy": 60500,
+      "avg_30d_jpy": 49500,
+      "min_history_jpy": 49500,
+      "discount_rate": 18.2,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 11000,
+      "reasons": [
+        "参考価格比 18.2% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "warm",
+        "wide_stage"
+      ],
+      "summary": "英国名門スピーカーブランドによる艶やかで立体感あふれる高解像サウンド。デザイン質感もトップクラス。"
+    },
+    {
+      "id": "anker-aerofit-pro",
+      "name": "Anker Soundcore AeroFit Pro",
+      "brand": "Anker",
+      "category": "open_ear",
+      "price_jpy": 18990,
+      "msrp_jpy": 22990,
+      "avg_30d_jpy": 18990,
+      "min_history_jpy": 18990,
+      "discount_rate": 17.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 17.4% OFF"
+      ],
+      "sound_tags": [
+        "open_airy",
+        "bass_boost",
+        "non_fatigue"
+      ],
+      "summary": "16.2mm大口径ドライバ＋着脱式ネックバンド付きでランニングも日常も1台完結。LDAC対応＆単体14時間のスタミナ。"
+    },
+    {
+      "id": "bowers-wilkins-px8",
+      "name": "Bowers & Wilkins Px8",
+      "brand": "Bowers & Wilkins",
+      "category": "headphone",
+      "price_jpy": 98000,
+      "msrp_jpy": 117700,
+      "avg_30d_jpy": 98000,
+      "min_history_jpy": 98000,
+      "discount_rate": 16.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 19700,
+      "reasons": [
+        "参考価格比 16.7% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "warm",
+        "wide_stage"
+      ],
+      "summary": "ナッパレザーとアルミアーム、40mmカーボンコーンを採用したB&Wワイヤレスヘッドホンの頂点。"
+    },
+    {
+      "id": "bose-qc-ultra-headphones",
+      "name": "Bose QC Ultra Headphones",
+      "brand": "Bose",
+      "category": "headphone",
+      "price_jpy": 49500,
+      "msrp_jpy": 59400,
+      "avg_30d_jpy": 49500,
+      "min_history_jpy": 49500,
+      "discount_rate": 16.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 9900,
+      "reasons": [
+        "参考価格比 16.7% OFF"
+      ],
+      "sound_tags": [
+        "tight_bass",
+        "vocal_forward",
+        "non_fatigue"
+      ],
+      "summary": "締まったサブベース(+3.2dB)と自然なボーカル帯域(0.0dB)。極上の装着感と空間オーディオが魅力の最上位機。"
+    },
+    {
+      "id": "sennheiser-ie-200",
+      "name": "Sennheiser IE 200",
+      "brand": "Sennheiser",
+      "category": "iem",
+      "price_jpy": 19800,
+      "msrp_jpy": 23760,
+      "avg_30d_jpy": 19800,
+      "min_history_jpy": 19800,
+      "discount_rate": 16.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3960,
+      "reasons": [
+        "参考価格比 16.7% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "hi_res_detail",
+        "non_fatigue"
+      ],
+      "summary": "7mm TrueResponseトランスデューサー搭載。イヤーピース位置で低音量を2段階調整できる軽量ニュートラル有線IEM。"
+    },
+    {
+      "id": "noble-fokus-mystique",
+      "name": "Noble Audio FoKus Mystique",
+      "brand": "Noble Audio",
+      "category": "tws",
+      "price_jpy": 54800,
+      "msrp_jpy": 64900,
+      "avg_30d_jpy": 54800,
+      "min_history_jpy": 54800,
+      "discount_rate": 15.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 10100,
+      "reasons": [
+        "参考価格比 15.6% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "v_shape",
+        "wide_stage"
+      ],
+      "summary": "カスタムIEMの名門Noble Audioが手掛けた1DD+2BAハイブリッド。音質一点突破の伝説的ハイエンドTWS。"
+    },
+    {
+      "id": "anker-space-a40",
+      "name": "Anker Soundcore Space A40",
+      "brand": "Anker",
+      "category": "tws",
+      "price_jpy": 10990,
+      "msrp_jpy": 12990,
+      "avg_30d_jpy": 10990,
+      "min_history_jpy": 10990,
+      "discount_rate": 15.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2000,
+      "reasons": [
+        "参考価格比 15.4% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "non_fatigue"
+      ],
+      "summary": "小型ビーン形状で単体最大10時間・合計50時間の超ロングバッテリー。クセの少ない聴きやすいバランス。"
+    },
+    {
+      "id": "jbl-live-beam-3",
+      "name": "JBL LIVE BEAM 3",
+      "brand": "JBL",
+      "category": "tws",
+      "price_jpy": 23800,
+      "msrp_jpy": 28050,
+      "avg_30d_jpy": 23800,
+      "min_history_jpy": 23800,
+      "discount_rate": 15.2,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4250,
+      "reasons": [
+        "参考価格比 15.2% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape",
+        "hi_res_detail"
+      ],
+      "summary": "タッチスクリーン付きスマート充電ケースとLDAC対応を2万円台で実現したJBLのヒットモデル。ノリの良いJBLサウンド。"
+    },
+    {
+      "id": "jbl-tune-beam-2",
+      "name": "JBL TUNE BEAM 2",
+      "brand": "JBL",
+      "category": "tws",
+      "price_jpy": 12800,
+      "msrp_jpy": 14960,
+      "avg_30d_jpy": 12800,
+      "min_history_jpy": 12800,
+      "discount_rate": 14.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2160,
+      "reasons": [
+        "参考価格比 14.4% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape"
+      ],
+      "summary": "1万円台前半でJBL Pure Bassサウンド・空間サウンド・マルチポイント・長時間再生を備えた万能エントリー機。"
+    },
+    {
+      "id": "beats-studio-pro",
+      "name": "Beats Studio Pro",
+      "brand": "Beats",
+      "category": "headphone",
+      "price_jpy": 42800,
+      "msrp_jpy": 49800,
+      "avg_30d_jpy": 42800,
+      "min_history_jpy": 42800,
+      "discount_rate": 14.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 7000,
+      "reasons": [
+        "参考価格比 14.1% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "tight_bass",
+        "v_shape"
+      ],
+      "summary": "USB-Cロスレスオーディオ内蔵DAC・空間オーディオ・Apple/Android両対応のワンタッチペアリングを備えたスタイリッシュ機。"
+    },
+    {
+      "id": "bose-qc-headphones",
+      "name": "Bose QuietComfort Headphones",
+      "brand": "Bose",
+      "category": "headphone",
+      "price_jpy": 39800,
+      "msrp_jpy": 46200,
+      "avg_30d_jpy": 39800,
+      "min_history_jpy": 39800,
+      "discount_rate": 13.9,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 6400,
+      "reasons": [
+        "参考価格比 13.9% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "warm",
+        "non_fatigue"
+      ],
+      "summary": "物理ボタン操作と極上の装着感、王道の強力ANCを受け継ぐBoseのスタンダードモデル。Ultraより軽量かつ手頃。"
+    },
+    {
+      "id": "beats-fit-pro",
+      "name": "Beats Fit Pro",
+      "brand": "Beats",
+      "category": "tws",
+      "price_jpy": 24800,
+      "msrp_jpy": 28800,
+      "avg_30d_jpy": 24800,
+      "min_history_jpy": 24800,
+      "discount_rate": 13.9,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 13.9% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "tight_bass"
+      ],
+      "summary": "ウィングチップ構造でランニングや筋トレでも絶対に落ちないH1チップ搭載TWS。スポーツ×iPhoneの鉄板。"
+    },
+    {
+      "id": "bang-olufsen-beoplay-ex",
+      "name": "Bang & Olufsen Beoplay EX",
+      "brand": "Bang & Olufsen",
+      "category": "tws",
+      "price_jpy": 49800,
+      "msrp_jpy": 57800,
+      "avg_30d_jpy": 49800,
+      "min_history_jpy": 49800,
+      "discount_rate": 13.8,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 8000,
+      "reasons": [
+        "参考価格比 13.8% OFF"
+      ],
+      "sound_tags": [
+        "wide_stage",
+        "hi_res_detail",
+        "warm"
+      ],
+      "summary": "北欧ラグジュアリーの美学と9.2mmネオジウムドライバによる艶やかなサウンド。IP57防塵防水も完備。"
+    },
+    {
+      "id": "letshuoer-s12-pro",
+      "name": "LETSHUOER S12 Pro",
+      "brand": "LETSHUOER",
+      "category": "iem",
+      "price_jpy": 22800,
+      "msrp_jpy": 26400,
+      "avg_30d_jpy": 22800,
+      "min_history_jpy": 22800,
+      "discount_rate": 13.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3600,
+      "reasons": [
+        "参考価格比 13.6% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "v_shape",
+        "tight_bass"
+      ],
+      "summary": "14.8mm大型平面磁界ドライバ＋2.5/3.5/4.4mm交換式プラグ付属。平面駆動IEMの決定版コスパモデル。"
+    },
+    {
+      "id": "beyerdynamic-dt-990-pro",
+      "name": "beyerdynamic DT 990 PRO (250Ω)",
+      "brand": "beyerdynamic",
+      "category": "headphone",
+      "price_jpy": 24800,
+      "msrp_jpy": 28600,
+      "avg_30d_jpy": 24800,
+      "min_history_jpy": 24800,
+      "discount_rate": 13.3,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3800,
+      "reasons": [
+        "参考価格比 13.3% OFF"
+      ],
+      "sound_tags": [
+        "v_shape",
+        "hi_res_detail",
+        "wide_stage"
+      ],
+      "summary": "ドイツの名門ベイヤーダイナミックによる開放型スタジオ定番機。圧倒的な空間の広さと繊細な高域解像度。"
+    },
+    {
+      "id": "victor-ha-fx550t",
+      "name": "Victor HA-FX550T",
+      "brand": "Victor",
+      "category": "tws",
+      "price_jpy": 25800,
+      "msrp_jpy": 29700,
+      "avg_30d_jpy": 25800,
+      "min_history_jpy": 25800,
+      "discount_rate": 13.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3900,
+      "reasons": [
+        "参考価格比 13.1% OFF"
+      ],
+      "sound_tags": [
+        "vocal_forward",
+        "hi_res_detail",
+        "warm"
+      ],
+      "summary": "シルク採用カーボン振動板と小型軽量ボディで、生楽器の質感と艶のあるボーカルを奏でる国産音質重視TWS。"
+    },
+    {
+      "id": "shure-se215-spe",
+      "name": "SHURE SE215 Special Edition",
+      "brand": "SHURE",
+      "category": "iem",
+      "price_jpy": 13800,
+      "msrp_jpy": 15800,
+      "avg_30d_jpy": 13800,
+      "min_history_jpy": 13800,
+      "discount_rate": 12.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2000,
+      "reasons": [
+        "参考価格比 12.7% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "non_fatigue",
+        "warm"
+      ],
+      "summary": "高い遮音性と厚みのある低音で長年愛されるモニター有線イヤホンの大定番。FPSゲームやステージ用途でも根強い人気。"
+    },
+    {
+      "id": "final-ze3000",
+      "name": "final ZE3000",
+      "brand": "final",
+      "category": "tws",
+      "price_jpy": 13800,
+      "msrp_jpy": 15800,
+      "avg_30d_jpy": 13800,
+      "min_history_jpy": 13800,
+      "discount_rate": 12.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2000,
+      "reasons": [
+        "参考価格比 12.7% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "wide_stage",
+        "hi_res_detail"
+      ],
+      "summary": "ANCをあえて省き、有線イヤホンに迫る低歪み・自然な音質だけに全振りしたfinalのロングセラー名機。"
+    },
+    {
+      "id": "qcy-melobuds-pro",
+      "name": "QCY MeloBuds Pro (HT08)",
+      "brand": "QCY",
+      "category": "tws",
+      "price_jpy": 5480,
+      "msrp_jpy": 6280,
+      "avg_30d_jpy": 5480,
+      "min_history_jpy": 5480,
+      "discount_rate": 12.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 800,
+      "reasons": [
+        "参考価格比 12.7% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape"
+      ],
+      "summary": "5,000円台でLDAC・最大-46dB ANC・マルチポイント・装着検知を全部盛りした中華コスパTWSの怪物。"
+    },
+    {
+      "id": "shokz-openfit",
+      "name": "Shokz OpenFit",
+      "brand": "Shokz",
+      "category": "open_ear",
+      "price_jpy": 21800,
+      "msrp_jpy": 24880,
+      "avg_30d_jpy": 21800,
+      "min_history_jpy": 21800,
+      "discount_rate": 12.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3080,
+      "reasons": [
+        "参考価格比 12.4% OFF"
+      ],
+      "sound_tags": [
+        "open_airy",
+        "non_fatigue",
+        "vocal_forward"
+      ],
+      "summary": "超柔軟シリコンフックでメガネ併用でも快適。自然な低音と聞き取りやすい声で、仕事中のながら聴きに最適。"
+    },
+    {
+      "id": "kz-castor-bass",
+      "name": "KZ Castor (Improved Bass)",
+      "brand": "KZ",
+      "category": "iem",
+      "price_jpy": 2980,
+      "msrp_jpy": 3400,
+      "avg_30d_jpy": 2980,
+      "min_history_jpy": 2980,
+      "discount_rate": 12.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 420,
+      "reasons": [
+        "参考価格比 12.4% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape"
+      ],
+      "summary": "2,000円台でデュアルダイナミック＋本体4連ディップスイッチによる物理EQ調整を搭載した重低音マニア歓喜の怪作。"
+    },
+    {
+      "id": "samsung-galaxy-buds3-pro",
+      "name": "Samsung Galaxy Buds3 Pro",
+      "brand": "Samsung",
+      "category": "tws",
+      "price_jpy": 33800,
+      "msrp_jpy": 38500,
+      "avg_30d_jpy": 33800,
+      "min_history_jpy": 33800,
+      "discount_rate": 12.2,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4700,
+      "reasons": [
+        "参考価格比 12.2% OFF"
+      ],
+      "sound_tags": [
+        "v_shape",
+        "hi_res_detail",
+        "bass_boost"
+      ],
+      "summary": "2Way（ダイナミック＋平面駆動ツイーター）搭載で明瞭な高域と力強い低音を両立。Galaxy端末では24bit/96kHz対応。"
+    },
+    {
+      "id": "fiio-jd1",
+      "name": "FiiO JD1",
+      "brand": "FiiO",
+      "category": "iem",
+      "price_jpy": 3480,
+      "msrp_jpy": 3960,
+      "avg_30d_jpy": 3480,
+      "min_history_jpy": 3480,
+      "discount_rate": 12.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 480,
+      "reasons": [
+        "参考価格比 12.1% OFF"
+      ],
+      "sound_tags": [
+        "v_shape",
+        "tight_bass"
+      ],
+      "summary": "大手中華オーディオブランドFiiOが放つ3,000円台エントリー有線機。LCP振動板とアルミ合金フェイスプレートで質感抜群。"
+    },
+    {
+      "id": "soundpeats-air4-pro",
+      "name": "SOUNDPEATS Air4 Pro",
+      "brand": "SOUNDPEATS",
+      "category": "tws",
+      "price_jpy": 7480,
+      "msrp_jpy": 8480,
+      "avg_30d_jpy": 7480,
+      "min_history_jpy": 7480,
+      "discount_rate": 11.8,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 1000,
+      "reasons": [
+        "参考価格比 11.8% OFF"
+      ],
+      "sound_tags": [
+        "tight_bass",
+        "vocal_forward",
+        "hi_res_detail"
+      ],
+      "summary": "7,000円台でSnapdragon Sound (aptX Lossless)・アダプティブANC・マルチポイントを備えた高コスパTWSの代表格。"
+    },
+    {
+      "id": "sony-wh-ch520",
+      "name": "Sony WH-CH520",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 6800,
+      "msrp_jpy": 7700,
+      "avg_30d_jpy": 6800,
+      "min_history_jpy": 6800,
+      "discount_rate": 11.7,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 900,
+      "reasons": [
+        "参考価格比 11.7% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "vocal_forward"
+      ],
+      "summary": "7千円台・147gの羽のような軽さで50時間再生。低域を抑えたクリアで見通しの良いサウンド。"
+    },
+    {
+      "id": "sony-ier-m7",
+      "name": "Sony IER-M7",
+      "brand": "Sony",
+      "category": "iem",
+      "price_jpy": 78000,
+      "msrp_jpy": 88000,
+      "avg_30d_jpy": 78000,
+      "min_history_jpy": 78000,
+      "discount_rate": 11.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 10000,
+      "reasons": [
+        "参考価格比 11.4% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "hi_res_detail",
+        "non_fatigue"
+      ],
+      "summary": "自社開発4BAドライバによる高解像度インイヤーモニター。定位感と音の分離が極めて高く制作現場でも支持。"
+    },
+    {
+      "id": "sony-mdr-mv1",
+      "name": "Sony MDR-MV1",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 52800,
+      "msrp_jpy": 59400,
+      "avg_30d_jpy": 52800,
+      "min_history_jpy": 52800,
+      "discount_rate": 11.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 6600,
+      "reasons": [
+        "参考価格比 11.1% OFF"
+      ],
+      "sound_tags": [
+        "wide_stage",
+        "flat",
+        "hi_res_detail"
+      ],
+      "summary": "立体音響制作向けに開発された背面開放型モニターヘッドホン。圧倒的な定位感と223gの軽さでリスニング用途でも絶賛。"
+    },
+    {
+      "id": "earfun-wave-pro",
+      "name": "EarFun Wave Pro",
+      "brand": "EarFun",
+      "category": "headphone",
+      "price_jpy": 7990,
+      "msrp_jpy": 8990,
+      "avg_30d_jpy": 7990,
+      "min_history_jpy": 7990,
+      "discount_rate": 11.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 1000,
+      "reasons": [
+        "参考価格比 11.1% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "non_fatigue"
+      ],
+      "summary": "1万円以下でLDAC・ANC・最大80時間再生・有線接続対応をすべて備えたEarFun初のオーバーイヤーヘッドホン。"
+    },
+    {
+      "id": "earfun-free-pro-3",
+      "name": "EarFun Free Pro 3",
+      "brand": "EarFun",
+      "category": "tws",
+      "price_jpy": 7990,
+      "msrp_jpy": 8990,
+      "avg_30d_jpy": 7990,
+      "min_history_jpy": 7990,
+      "discount_rate": 11.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 1000,
+      "reasons": [
+        "参考価格比 11.1% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "tight_bass"
+      ],
+      "summary": "片耳5gの超小型ボディ＋イヤーフックで外れにくく、Snapdragon Sound (aptX Adaptive) とANCを備えたコスパ機。"
+    },
+    {
+      "id": "edifier-neobuds-pro-2",
+      "name": "Edifier NeoBuds Pro 2",
+      "brand": "Edifier",
+      "category": "tws",
+      "price_jpy": 17800,
+      "msrp_jpy": 19990,
+      "avg_30d_jpy": 17800,
+      "min_history_jpy": 17800,
+      "discount_rate": 11.0,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2190,
+      "reasons": [
+        "参考価格比 11.0% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "v_shape",
+        "bass_boost"
+      ],
+      "summary": "Knowles製BA＋10mmダイナミックのハイブリッド構成＆最大-50dBの強力ANC＆LDAC/LHDC対応で2万円以下の実力派。"
+    },
+    {
+      "id": "final-ze8000-mk2",
+      "name": "final ZE8000 MK2",
+      "brand": "final",
+      "category": "tws",
+      "price_jpy": 32800,
+      "msrp_jpy": 36800,
+      "avg_30d_jpy": 32800,
+      "min_history_jpy": 32800,
+      "discount_rate": 10.9,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 10.9% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "wide_stage",
+        "flat"
+      ],
+      "summary": "「8K SOUND」を掲げ、デジタル信号処理とAB級アンプで圧倒的な情報量と定位を追求した変態的高音質TWS。"
+    },
+    {
+      "id": "cmf-buds-pro-2",
+      "name": "CMF by Nothing Buds Pro 2",
+      "brand": "CMF by Nothing",
+      "category": "tws",
+      "price_jpy": 9800,
+      "msrp_jpy": 11000,
+      "avg_30d_jpy": 9800,
+      "min_history_jpy": 9800,
+      "discount_rate": 10.9,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 1200,
+      "reasons": [
+        "参考価格比 10.9% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost",
+        "v_shape",
+        "hi_res_detail"
+      ],
+      "summary": "Nothingのサブブランドが放つ1万円切り衝撃作。ケースのスマートダイヤルで音量操作可能＆11mm+6mmデュアルドライバ＋LDAC搭載。"
+    },
+    {
+      "id": "huawei-freeclip",
+      "name": "HUAWEI FreeClip",
+      "brand": "HUAWEI",
+      "category": "open_ear",
+      "price_jpy": 24800,
+      "msrp_jpy": 27800,
+      "avg_30d_jpy": 24800,
+      "min_history_jpy": 24800,
+      "discount_rate": 10.8,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3000,
+      "reasons": [
+        "参考価格比 10.8% OFF"
+      ],
+      "sound_tags": [
+        "open_airy",
+        "vocal_forward",
+        "non_fatigue"
+      ],
+      "summary": "イヤーカフ型の先駆者。左右自動識別・5.6gの羽のような軽さ・アクセサリー感覚のデザインでオープンイヤー界の覇権機。"
+    },
+    {
+      "id": "audio-technica-ath-m50xbt2",
+      "name": "Audio-Technica ATH-M50xBT2",
+      "brand": "Audio-Technica",
+      "category": "headphone",
+      "price_jpy": 23800,
+      "msrp_jpy": 26620,
+      "avg_30d_jpy": 23800,
+      "min_history_jpy": 23800,
+      "discount_rate": 10.6,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2820,
+      "reasons": [
+        "参考価格比 10.6% OFF"
+      ],
+      "sound_tags": [
+        "tight_bass",
+        "hi_res_detail"
+      ],
+      "summary": "世界定番モニター M50x のワイヤレス版。キレのある低域と正確な定位でDTMから普段聴きまで対応。"
+    },
+    {
+      "id": "shokz-openfit-air",
+      "name": "Shokz OpenFit Air",
+      "brand": "Shokz",
+      "category": "open_ear",
+      "price_jpy": 17800,
+      "msrp_jpy": 19880,
+      "avg_30d_jpy": 17800,
+      "min_history_jpy": 17800,
+      "discount_rate": 10.5,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2080,
+      "reasons": [
+        "参考価格比 10.5% OFF"
+      ],
+      "sound_tags": [
+        "open_airy",
+        "non_fatigue",
+        "tight_bass"
+      ],
+      "summary": "Shokzの耳掛け型オープンイヤーをより手頃＆フィット感重視に進化させたモデル。メガネ併用でも快適。"
+    },
+    {
+      "id": "huawei-freebuds-pro-3",
+      "name": "HUAWEI FreeBuds Pro 3",
+      "brand": "HUAWEI",
+      "category": "tws",
+      "price_jpy": 25800,
+      "msrp_jpy": 28800,
+      "avg_30d_jpy": 25800,
+      "min_history_jpy": 25800,
+      "discount_rate": 10.4,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3000,
+      "reasons": [
+        "参考価格比 10.4% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "tight_bass",
+        "vocal_forward"
+      ],
+      "summary": "11mmダイナミック＋マイクロ平面振動板のデュアルドライバと業界トップクラスの通話ノイズ低減を誇る隠れた名機。"
+    },
+    {
+      "id": "apple-airpods-pro-2",
+      "name": "Apple AirPods Pro 2",
+      "brand": "Apple",
+      "category": "tws",
+      "price_jpy": 35800,
+      "msrp_jpy": 39800,
+      "avg_30d_jpy": 35800,
+      "min_history_jpy": 35800,
+      "discount_rate": 10.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 10.1% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "non_fatigue"
+      ],
+      "summary": "全帯域の誇張が極めて少ないフラット基準。ジャンルを問わず自然に鳴らし切るiPhoneユーザー鉄板の万能機。"
+    },
+    {
+      "id": "technics-eah-az100",
+      "name": "Technics EAH-AZ100",
+      "brand": "Technics",
+      "category": "tws",
+      "price_jpy": 35600,
+      "msrp_jpy": 39600,
+      "avg_30d_jpy": 35600,
+      "min_history_jpy": 35600,
+      "discount_rate": 10.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 10.1% OFF"
+      ],
+      "sound_tags": [
+        "hi_res_detail",
+        "tight_bass",
+        "wide_stage"
+      ],
+      "summary": "磁性流体ドライバによる深い低域のキレと高域+4.2dBの圧巻解像度。楽器分離と空間の見通しが別格。"
+    },
+    {
+      "id": "bose-ultra-open-earbuds",
+      "name": "Bose Ultra Open Earbuds",
+      "brand": "Bose",
+      "category": "open_ear",
+      "price_jpy": 35600,
+      "msrp_jpy": 39600,
+      "avg_30d_jpy": 35600,
+      "min_history_jpy": 35600,
+      "discount_rate": 10.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 4000,
+      "reasons": [
+        "参考価格比 10.1% OFF"
+      ],
+      "sound_tags": [
+        "open_airy",
+        "non_fatigue",
+        "wide_stage"
+      ],
+      "summary": "耳を塞がないカフ型で圧迫感ゼロ。オープンイヤーとは思えない豊かな広がりと空間オーディオで1日中着けっぱなしにできる。"
+    },
+    {
+      "id": "sony-mdr-cd900st",
+      "name": "Sony MDR-CD900ST",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 17800,
+      "msrp_jpy": 19800,
+      "avg_30d_jpy": 17800,
+      "min_history_jpy": 17800,
+      "discount_rate": 10.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 2000,
+      "reasons": [
+        "参考価格比 10.1% OFF"
+      ],
+      "sound_tags": [
+        "flat",
+        "vocal_forward",
+        "hi_res_detail"
+      ],
+      "summary": "日本のレコーディングスタジオの標準機として君臨する有線モニターヘッドホン。音の輪郭とボーカルの粗まで鮮明に再現。"
+    },
+    {
+      "id": "sony-wf-c510",
+      "name": "Sony WF-C510",
+      "brand": "Sony",
+      "category": "tws",
+      "price_jpy": 8900,
+      "msrp_jpy": 9900,
+      "avg_30d_jpy": 8900,
+      "min_history_jpy": 8900,
+      "discount_rate": 10.1,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 1000,
+      "reasons": [
+        "参考価格比 10.1% OFF"
+      ],
+      "sound_tags": [
+        "vocal_forward",
+        "non_fatigue"
+      ],
+      "summary": "ソニー最小クラスの軽量4.6gボディに外音取り込み・マルチポイント・最大11時間再生を詰め込んだ1万円以下の鉄板入門機。"
+    },
+    {
+      "id": "sony-ult-wear",
+      "name": "Sony ULT WEAR",
+      "brand": "Sony",
+      "category": "headphone",
+      "price_jpy": 29700,
+      "msrp_jpy": 33000,
+      "avg_30d_jpy": 29700,
+      "min_history_jpy": 29700,
+      "discount_rate": 10.0,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 3300,
+      "reasons": [
+        "参考価格比 10.0% OFF"
+      ],
+      "sound_tags": [
+        "bass_boost"
+      ],
+      "summary": "低域+6.4dB（サブベース+6.1dB）の圧倒的量感。クラブ系キックが身体ごと響く重低音特化＆高コスパ機。"
+    },
+    {
+      "id": "kz-zs10-pro-x",
+      "name": "KZ ZS10 Pro X",
+      "brand": "KZ",
+      "category": "iem",
+      "price_jpy": 6480,
+      "msrp_jpy": 7200,
+      "avg_30d_jpy": 6480,
+      "min_history_jpy": 6480,
+      "discount_rate": 10.0,
+      "drop_from_avg_pct": 0.0,
+      "is_all_time_low": false,
+      "is_deal": true,
+      "savings_jpy": 720,
+      "reasons": [
+        "参考価格比 10.0% OFF"
+      ],
+      "sound_tags": [
+        "v_shape",
+        "bass_boost",
+        "hi_res_detail"
+      ],
+      "summary": "1DD+4BAの片側5ドライバ構成を6,000円台で実現するKZの定番ドンシャリ機。ライブ感のある派手で楽しいサウンド。"
+    }
+  ]
+}

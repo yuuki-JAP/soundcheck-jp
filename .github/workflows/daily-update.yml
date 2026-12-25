@@ -1,0 +1,82 @@
+name: Daily Price Update & Deploy Pages
+
+on:
+  schedule:
+    # 毎日 06:00 JST (21:00 UTC)
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-daily-update"
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch latest prices (Rakuten 2026 OpenAPI with safe fallback)
+        env:
+          RAKUTEN_API_ENDPOINT: ${{ vars.RAKUTEN_API_ENDPOINT || 'https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20260701' }}
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          RAKUTEN_REFERER: ${{ vars.RAKUTEN_REFERER || 'https://yuuki-jap.github.io/soundcheck-jp/' }}
+        run: python scripts/fetch_prices.py
+
+      - name: Detect deals & price drops
+        run: python scripts/detect_deals.py
+
+      - name: Build public JSON files
+        run: python scripts/build_public_json.py
+
+      - name: Validate dataset against JSON Schema
+        run: python scripts/validate_data.py
+
+      - name: Generate 30+ static item pages, sitemap & run checks
+        run: python scripts/build_site.py
+
+      - name: Commit updated data & generated pages if changed
+        run: |
+          git config user.name "soundcheck-bot"
+          git config user.email "soundcheck-bot@users.noreply.github.com"
+          git add data/generated/ site/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): daily price update & static rebuild [skip ci]"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy-pages:
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

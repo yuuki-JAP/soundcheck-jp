@@ -1,0 +1,38 @@
+[
+  {
+    "id": "earfun-official-airpro4",
+    "category": "brand_official",
+    "badge": "PR / EarFun公式",
+    "title": "EarFun Air Pro 4 ほか公式ストア限定クーポンをチェック",
+    "description": "1万円以下クラスでLDAC・aptX Lossless対応の鉄板機 EarFun Air Pro 4 などを扱う公式直販ストア。セール・クーポン適用でさらにお得に購入できます。",
+    "cta_label": "EarFun 公式ストアを見る",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BIWS8+CAD38Y+5REO+601S2",
+    "pixel_url": "https://www18.a8.net/0.gif?a8mat=4BIWS8+CAD38Y+5REO+601S2",
+    "status": "active",
+    "note": "PR / A8.net公式提携リンク（EarFun Japan公式サイトへ遷移）"
+  },
+  {
+    "id": "audible-free-trial",
+    "category": "audio_content",
+    "badge": "PR / Audible公式",
+    "title": "Audible プレミアムプラン 30日間無料体験",
+    "description": "通勤・ランニング中にイヤホンで聴く「聴く読書」。ボーカル帯域がクリアなイヤホンやオープンイヤー機との相性が抜群です。",
+    "cta_label": "Audible 30日間無料体験を見る",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BIWS8+H9LBM+5TB0+5Z6WY",
+    "pixel_url": "https://www10.a8.net/0.gif?a8mat=4BIWS8+H9LBM+5TB0+5Z6WY",
+    "status": "active",
+    "note": "PR / 初回登録の方は30日間無料体験可能（無料期間中の解約もOK）"
+  },
+  {
+    "id": "rakuten-audio-search",
+    "category": "ec",
+    "badge": "PR / 楽天市場",
+    "title": "楽天市場でイヤホン・ヘッドホン最新相場＆ポイント還元を比較",
+    "description": "お買い物マラソン・スーパーSALE・SPUを組み合わせると実質価格が大きく下がります。まずは注目のハイエンド機から相場をチェック。",
+    "cta_label": "楽天市場で人気ハイエンドを見る",
+    "url": "https://a.r10.to/TCcBED",
+    "pixel_url": "",
+    "status": "active",
+    "note": "PR / 楽天公式アフィリエイトリンク（全30機種の各詳細ページからも楽天検索リンクへ遷移できます）"
+  }
+]

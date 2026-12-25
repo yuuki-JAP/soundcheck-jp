@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="VdZFZMi7k6__9YteEYvCcLy8Jue6YmK_NNMEVsXJgZ8" />
+  <title>3機種 音質・スペック横並び比較 | SOUND CHECK</title>
+  <meta name="description" content="最大3機種のイヤホン・ヘッドホンをAutoEq周波数特性（FRカーブ）の重ね合わせグラフとスペック表で横並び比較。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SOUND CHECK HUB" />
+  <meta property="og:title" content="3機種 音質・スペック横並び比較 | SOUND CHECK HUB" />
+  <meta property="og:description" content="AutoEq公開測定FRカーブを3機種重ねて表示。低音・ボーカル・高域の違いを一目で比較。" />
+  <meta property="og:url" content="https://yuuki-jap.github.io/soundcheck-jp/compare.html" />
+  <meta property="og:image" content="https://yuuki-jap.github.io/soundcheck-jp/assets/ogp-default.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./js/analytics.js" defer></script>
+  <script src="./js/utm.js" defer></script>
+  <script src="./js/compare.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand-link" data-preserve-utm>
+        <span class="brand-mark">SC</span>
+        <span>SOUND CHECK</span>
+        <span class="brand-sub">HUB</span>
+      </a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="./" class="nav-link" data-preserve-utm>カタログ</a>
+        <a href="./compare.html" class="nav-link is-active" data-preserve-utm>3機種比較</a>
+        <a href="./deals.html" class="nav-link" data-preserve-utm>値下げ・お得</a>
+        <a href="./about.html" class="nav-link" data-preserve-utm>基準・運営</a>
+      </nav>
+      <div class="header-right">
+        <button type="button" class="sound-toggle-btn" data-sound-toggle aria-pressed="false">Sound: OFF</button>
+        <span id="meta-updated" class="updated-pill">データ更新中...</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="pr-notice-bar">
+    <div class="container pr-notice-inner">
+      <span class="pr-tag">PR</span>
+      <span>本ページはアフィリエイト広告を含みます。FRカーブは AutoEq 公開測定データに基づく -14.0 LUFS 基準シミュレーション特性です。</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="./" data-preserve-utm>ホーム</a>
+      <span>/</span>
+      <span>3機種 横並び比較</span>
+    </nav>
+
+    <div class="section-head" style="margin-bottom:18px;">
+      <div>
+        <h1 class="hero-title" style="font-size:clamp(22px,3.2vw,34px);margin-bottom:6px;">最大3機種 FRカーブ＆スペック横並び比較</h1>
+        <p class="section-sub">気になる3台を選ぶと、20Hz–20kHzの周波数特性を重ね合わせ表示。URLはそのままSNSや友達に共有できます。</p>
+      </div>
+      <button id="btn-copy-url" type="button" class="btn btn-accent-outline btn-sm">比較URLをコピー</button>
+    </div>
+
+    <section class="compare-selectors" id="compare-selectors" aria-label="比較機種選択"></section>
+
+    <section class="panel-card" style="margin-bottom:22px;">
+      <div class="section-head" style="margin-bottom:12px;">
+        <div>
+          <h2 style="margin:0 0 4px;">AutoEq 周波数特性（FRカーブ）重ね比較</h2>
+          <p class="section-sub">0 dB基準線に対する各帯域の相対バランス（帯域ハイライト切替対応）</p>
+        </div>
+        <div class="chip-row" id="band-focus-controls">
+          <button type="button" class="pill is-active" data-focus="full">全帯域</button>
+          <button type="button" class="pill" data-focus="low">LOW (20–250Hz)</button>
+          <button type="button" class="pill" data-focus="vocal">VOCAL (1–4kHz)</button>
+          <button type="button" class="pill" data-focus="high">HIGH (6–16kHz)</button>
+        </div>
+      </div>
+      <div id="fr-chart-box" class="chart-box"></div>
+      <div id="fr-chart-legend" class="chart-legend"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">スペック・音質・相場マトリクス</h2>
+          <p class="section-sub">価格最安・最長バッテリー・最軽量などの優位項目をハイライト表示</p>
+        </div>
+      </div>
+      <div class="compare-table-wrap">
+        <table class="compare-table" id="compare-table"></table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>FRカーブの読み方</h3>
+        <p>20–250Hzが高いほど重低音の量感が増し、1–4kHzはボーカルや歌詞の近さ、6–16kHzはシンバルの煌めき・解像感と刺さりやすさに関係します。</p>
+      </div>
+      <div class="footer-col">
+        <h3>アフィリエイト（PR）・免責事項</h3>
+        <p>当サイトはアフィリエイト広告を利用しています。表示価格・在庫は更新時点の参考値であり、購入前に必ずリンク先ショップの最新情報をご確認ください。</p>
+      </div>
+      <div class="footer-col">
+        <h3>サイト情報・法務</h3>
+        <div class="footer-links">
+          <a href="./" data-preserve-utm>カタログトップ</a>
+          <a href="./about.html" data-preserve-utm>運営者情報・評価基準</a>
+          <a href="./privacy.html" data-preserve-utm>プライバシーポリシー</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
