@@ -209,90 +209,606 @@
       "source": "master_reference"
     }
   ],
-  "shure-se215-spe": [],
-  "sennheiser-ie-200": [],
-  "moondrop-aria-2": [],
-  "moondrop-chu-2": [],
-  "final-e3000": [],
-  "truthear-hexa": [],
-  "sony-ier-m7": [],
-  "apple-airpods-4-anc": [],
-  "samsung-galaxy-buds3-pro": [],
-  "google-pixel-buds-pro-2": [],
-  "anker-soundcore-p40i": [],
-  "victor-ha-fx550t": [],
-  "sony-mdr-cd900st": [],
-  "sennheiser-hd-660s2": [],
-  "anker-soundcore-space-one": [],
-  "apple-airpods-max-usbc": [],
-  "sony-wf-1000xm4": [],
-  "sony-wh-1000xm4": [],
-  "technics-eah-az60m2": [],
-  "bose-qc-earbuds-2": [],
-  "sony-wf-c510": [],
-  "sony-linkbuds-fit": [],
-  "sony-linkbuds-open": [],
-  "sony-mdr-mv1": [],
-  "audio-technica-ath-twx9": [],
-  "audio-technica-ath-twx7": [],
-  "audio-technica-ath-m50x": [],
-  "jbl-live-beam-3": [],
-  "jbl-tune-beam-2": [],
-  "yamaha-tw-e7b": [],
-  "beats-studio-pro": [],
-  "beats-fit-pro": [],
-  "bowers-wilkins-pi8": [],
-  "bowers-wilkins-px8": [],
-  "bang-olufsen-beoplay-ex": [],
-  "marshall-major-v": [],
-  "marshall-motif-ii-anc": [],
-  "beyerdynamic-dt-990-pro": [],
-  "akg-k701": [],
-  "bose-qc-headphones": [],
-  "cmf-buds-pro-2": [],
-  "aviot-te-zx1": [],
-  "aviot-te-q3": [],
-  "final-ze3000": [],
-  "final-ze8000-mk2": [],
-  "final-vr3000": [],
-  "huawei-freeclip": [],
-  "huawei-freebuds-pro-3": [],
-  "edifier-neobuds-pro-2": [],
-  "edifier-stax-spirit-s5": [],
-  "earfun-wave-pro": [],
-  "earfun-free-pro-3": [],
-  "noble-fokus-mystique": [],
-  "meze-99-classics": [],
-  "devialet-gemini-ii": [],
-  "shokz-openfit-air": [],
-  "moondrop-blessing-3": [],
-  "moondrop-space-travel": [],
-  "truthear-zero-red": [],
-  "simgot-ea500-lm": [],
-  "simgot-ew200": [],
-  "7hz-salnotes-zero-2": [],
-  "7hz-timeless": [],
-  "tangzu-waner-sg": [],
-  "kz-zs10-pro-x": [],
-  "kz-castor-bass": [],
-  "kiwi-ears-cadenza": [],
-  "kiwi-ears-orchestra-lite": [],
-  "letshuoer-s12-pro": [],
-  "fiio-jd1": [],
-  "fiio-ft1": [],
-  "aful-performer-5": [],
-  "tanchjim-origin": [],
-  "dunu-davinci": [],
-  "thieaudio-hype-4": [],
-  "soundpeats-air4-pro": [],
-  "soundpeats-capsule3-pro-plus": [],
-  "qcy-melobuds-pro": [],
-  "xiaomi-redmi-buds-6-lite": [],
-  "xiaomi-buds-5": [],
-  "apple-airpods-pro-1": [],
-  "sennheiser-momentum-tw-3": [],
-  "anker-soundcore-liberty-3-pro": [],
-  "moondrop-aria-2021": [],
-  "earfun-air-pro-3": [],
-  "jbl-tour-pro-2": []
+  "shure-se215-spe": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 13800,
+      "source": "master_reference"
+    }
+  ],
+  "sennheiser-ie-200": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 19800,
+      "source": "master_reference"
+    }
+  ],
+  "moondrop-aria-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 13500,
+      "source": "master_reference"
+    }
+  ],
+  "moondrop-chu-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 3300,
+      "source": "master_reference"
+    }
+  ],
+  "final-e3000": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 5480,
+      "source": "master_reference"
+    }
+  ],
+  "truthear-hexa": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 12800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-ier-m7": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 78000,
+      "source": "master_reference"
+    }
+  ],
+  "apple-airpods-4-anc": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 27800,
+      "source": "master_reference"
+    }
+  ],
+  "samsung-galaxy-buds3-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 33800,
+      "source": "master_reference"
+    }
+  ],
+  "google-pixel-buds-pro-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 33800,
+      "source": "master_reference"
+    }
+  ],
+  "anker-soundcore-p40i": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7290,
+      "source": "master_reference"
+    }
+  ],
+  "victor-ha-fx550t": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 25800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-mdr-cd900st": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 17800,
+      "source": "master_reference"
+    }
+  ],
+  "sennheiser-hd-660s2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 72000,
+      "source": "master_reference"
+    }
+  ],
+  "anker-soundcore-space-one": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 9990,
+      "source": "master_reference"
+    }
+  ],
+  "apple-airpods-max-usbc": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 81800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-wf-1000xm4": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 26800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-wh-1000xm4": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 39800,
+      "source": "master_reference"
+    }
+  ],
+  "technics-eah-az60m2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ],
+  "bose-qc-earbuds-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 32800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-wf-c510": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 8900,
+      "source": "master_reference"
+    }
+  ],
+  "sony-linkbuds-fit": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 26800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-linkbuds-open": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 26800,
+      "source": "master_reference"
+    }
+  ],
+  "sony-mdr-mv1": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 52800,
+      "source": "master_reference"
+    }
+  ],
+  "audio-technica-ath-twx9": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 29800,
+      "source": "master_reference"
+    }
+  ],
+  "audio-technica-ath-twx7": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 21800,
+      "source": "master_reference"
+    }
+  ],
+  "audio-technica-ath-m50x": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 21800,
+      "source": "master_reference"
+    }
+  ],
+  "jbl-live-beam-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 23800,
+      "source": "master_reference"
+    }
+  ],
+  "jbl-tune-beam-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 12800,
+      "source": "master_reference"
+    }
+  ],
+  "yamaha-tw-e7b": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 19800,
+      "source": "master_reference"
+    }
+  ],
+  "beats-studio-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 42800,
+      "source": "master_reference"
+    }
+  ],
+  "beats-fit-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ],
+  "bowers-wilkins-pi8": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 64800,
+      "source": "master_reference"
+    }
+  ],
+  "bowers-wilkins-px8": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 98000,
+      "source": "master_reference"
+    }
+  ],
+  "bang-olufsen-beoplay-ex": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 49800,
+      "source": "master_reference"
+    }
+  ],
+  "marshall-major-v": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 21800,
+      "source": "master_reference"
+    }
+  ],
+  "marshall-motif-ii-anc": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 27800,
+      "source": "master_reference"
+    }
+  ],
+  "beyerdynamic-dt-990-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ],
+  "akg-k701": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 22800,
+      "source": "master_reference"
+    }
+  ],
+  "bose-qc-headphones": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 39800,
+      "source": "master_reference"
+    }
+  ],
+  "cmf-buds-pro-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 9800,
+      "source": "master_reference"
+    }
+  ],
+  "aviot-te-zx1": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 44800,
+      "source": "master_reference"
+    }
+  ],
+  "aviot-te-q3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 10900,
+      "source": "master_reference"
+    }
+  ],
+  "final-ze3000": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 13800,
+      "source": "master_reference"
+    }
+  ],
+  "final-ze8000-mk2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 32800,
+      "source": "master_reference"
+    }
+  ],
+  "final-vr3000": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7480,
+      "source": "master_reference"
+    }
+  ],
+  "huawei-freeclip": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ],
+  "huawei-freebuds-pro-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 25800,
+      "source": "master_reference"
+    }
+  ],
+  "edifier-neobuds-pro-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 17800,
+      "source": "master_reference"
+    }
+  ],
+  "edifier-stax-spirit-s5": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 69800,
+      "source": "master_reference"
+    }
+  ],
+  "earfun-wave-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7990,
+      "source": "master_reference"
+    }
+  ],
+  "earfun-free-pro-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7990,
+      "source": "master_reference"
+    }
+  ],
+  "noble-fokus-mystique": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 54800,
+      "source": "master_reference"
+    }
+  ],
+  "meze-99-classics": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 46200,
+      "source": "master_reference"
+    }
+  ],
+  "devialet-gemini-ii": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 64800,
+      "source": "master_reference"
+    }
+  ],
+  "shokz-openfit-air": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 17800,
+      "source": "master_reference"
+    }
+  ],
+  "moondrop-blessing-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 49800,
+      "source": "master_reference"
+    }
+  ],
+  "moondrop-space-travel": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 3980,
+      "source": "master_reference"
+    }
+  ],
+  "truthear-zero-red": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 8900,
+      "source": "master_reference"
+    }
+  ],
+  "simgot-ea500-lm": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 13800,
+      "source": "master_reference"
+    }
+  ],
+  "simgot-ew200": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 6480,
+      "source": "master_reference"
+    }
+  ],
+  "7hz-salnotes-zero-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 3980,
+      "source": "master_reference"
+    }
+  ],
+  "7hz-timeless": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 32800,
+      "source": "master_reference"
+    }
+  ],
+  "tangzu-waner-sg": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 3480,
+      "source": "master_reference"
+    }
+  ],
+  "kz-zs10-pro-x": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 6480,
+      "source": "master_reference"
+    }
+  ],
+  "kz-castor-bass": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 2980,
+      "source": "master_reference"
+    }
+  ],
+  "kiwi-ears-cadenza": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 5680,
+      "source": "master_reference"
+    }
+  ],
+  "kiwi-ears-orchestra-lite": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 39800,
+      "source": "master_reference"
+    }
+  ],
+  "letshuoer-s12-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 22800,
+      "source": "master_reference"
+    }
+  ],
+  "fiio-jd1": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 3480,
+      "source": "master_reference"
+    }
+  ],
+  "fiio-ft1": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 25800,
+      "source": "master_reference"
+    }
+  ],
+  "aful-performer-5": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 33800,
+      "source": "master_reference"
+    }
+  ],
+  "tanchjim-origin": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 38800,
+      "source": "master_reference"
+    }
+  ],
+  "dunu-davinci": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 48800,
+      "source": "master_reference"
+    }
+  ],
+  "thieaudio-hype-4": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 64800,
+      "source": "master_reference"
+    }
+  ],
+  "soundpeats-air4-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7480,
+      "source": "master_reference"
+    }
+  ],
+  "soundpeats-capsule3-pro-plus": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 12800,
+      "source": "master_reference"
+    }
+  ],
+  "qcy-melobuds-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 5480,
+      "source": "master_reference"
+    }
+  ],
+  "xiaomi-redmi-buds-6-lite": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 2480,
+      "source": "master_reference"
+    }
+  ],
+  "xiaomi-buds-5": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 11480,
+      "source": "master_reference"
+    }
+  ],
+  "apple-airpods-pro-1": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ],
+  "sennheiser-momentum-tw-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 29800,
+      "source": "master_reference"
+    }
+  ],
+  "anker-soundcore-liberty-3-pro": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 14990,
+      "source": "master_reference"
+    }
+  ],
+  "moondrop-aria-2021": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 11800,
+      "source": "master_reference"
+    }
+  ],
+  "earfun-air-pro-3": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 7990,
+      "source": "master_reference"
+    }
+  ],
+  "jbl-tour-pro-2": [
+    {
+      "date": "2026-12-25",
+      "price_jpy": 24800,
+      "source": "master_reference"
+    }
+  ]
 }

@@ -448,5 +448,1295 @@
     "latest_shop_name": "",
     "latest_source": "master_reference",
     "updated_at": "2026-12-22T02:31:44+09:00"
+  },
+  "shure-se215-spe": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 13800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 13800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sennheiser-ie-200": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 19800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 19800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "moondrop-aria-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 13500,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 13500,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "moondrop-chu-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 3300,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 3300,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "final-e3000": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 5480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 5480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "truthear-hexa": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 12800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 12800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-ier-m7": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 78000,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 78000,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "apple-airpods-4-anc": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 27800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 27800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "samsung-galaxy-buds3-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 33800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 33800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "google-pixel-buds-pro-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 33800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 33800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "anker-soundcore-p40i": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7290,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7290,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "victor-ha-fx550t": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 25800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 25800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-mdr-cd900st": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 17800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 17800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sennheiser-hd-660s2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 72000,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 72000,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "anker-soundcore-space-one": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 9990,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 9990,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "apple-airpods-max-usbc": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 81800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 81800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-wf-1000xm4": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 26800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 26800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-wh-1000xm4": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 39800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 39800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "technics-eah-az60m2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "bose-qc-earbuds-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 32800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 32800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-wf-c510": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 8900,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 8900,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-linkbuds-fit": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 26800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 26800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-linkbuds-open": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 26800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 26800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sony-mdr-mv1": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 52800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 52800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "audio-technica-ath-twx9": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 29800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 29800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "audio-technica-ath-twx7": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 21800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 21800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "audio-technica-ath-m50x": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 21800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 21800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "jbl-live-beam-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 23800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 23800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "jbl-tune-beam-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 12800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 12800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "yamaha-tw-e7b": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 19800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 19800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "beats-studio-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 42800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 42800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "beats-fit-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "bowers-wilkins-pi8": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 64800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 64800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "bowers-wilkins-px8": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 98000,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 98000,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "bang-olufsen-beoplay-ex": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 49800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 49800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "marshall-major-v": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 21800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 21800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "marshall-motif-ii-anc": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 27800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 27800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "beyerdynamic-dt-990-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "akg-k701": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 22800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 22800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "bose-qc-headphones": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 39800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 39800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "cmf-buds-pro-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 9800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 9800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "aviot-te-zx1": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 44800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 44800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "aviot-te-q3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 10900,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 10900,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "final-ze3000": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 13800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 13800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "final-ze8000-mk2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 32800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 32800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "final-vr3000": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "huawei-freeclip": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "huawei-freebuds-pro-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 25800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 25800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "edifier-neobuds-pro-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 17800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 17800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "edifier-stax-spirit-s5": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 69800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 69800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "earfun-wave-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7990,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7990,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "earfun-free-pro-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7990,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7990,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "noble-fokus-mystique": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 54800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 54800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "meze-99-classics": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 46200,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 46200,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "devialet-gemini-ii": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 64800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 64800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "shokz-openfit-air": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 17800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 17800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "moondrop-blessing-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 49800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 49800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "moondrop-space-travel": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 3980,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 3980,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "truthear-zero-red": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 8900,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 8900,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "simgot-ea500-lm": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 13800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 13800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "simgot-ew200": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 6480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 6480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "7hz-salnotes-zero-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 3980,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 3980,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "7hz-timeless": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 32800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 32800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "tangzu-waner-sg": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 3480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 3480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "kz-zs10-pro-x": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 6480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 6480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "kz-castor-bass": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 2980,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 2980,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "kiwi-ears-cadenza": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 5680,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 5680,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "kiwi-ears-orchestra-lite": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 39800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 39800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "letshuoer-s12-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 22800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 22800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "fiio-jd1": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 3480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 3480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "fiio-ft1": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 25800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 25800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "aful-performer-5": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 33800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 33800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "tanchjim-origin": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 38800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 38800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "dunu-davinci": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 48800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 48800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "thieaudio-hype-4": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 64800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 64800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "soundpeats-air4-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "soundpeats-capsule3-pro-plus": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 12800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 12800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "qcy-melobuds-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 5480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 5480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "xiaomi-redmi-buds-6-lite": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 2480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 2480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "xiaomi-buds-5": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 11480,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 11480,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "apple-airpods-pro-1": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "sennheiser-momentum-tw-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 29800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 29800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "anker-soundcore-liberty-3-pro": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 14990,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 14990,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "moondrop-aria-2021": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 11800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 11800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "earfun-air-pro-3": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 7990,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 7990,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
+  },
+  "jbl-tour-pro-2": {
+    "history": [
+      {
+        "date": "2026-12-25",
+        "price_jpy": 24800,
+        "source": "master_reference"
+      }
+    ],
+    "latest_price_jpy": 24800,
+    "latest_affiliate_url": "",
+    "latest_item_url": "",
+    "latest_shop_name": "",
+    "latest_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00"
   }
 }

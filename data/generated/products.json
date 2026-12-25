@@ -8397,8 +8397,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=SHURE+SE215+Special+Edition",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -8468,8 +8468,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sennheiser+IE+200",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -8539,8 +8539,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E6%9C%88%E9%9B%A8+%28MOONDROP%29+Aria+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -8609,8 +8609,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E6%9C%88%E9%9B%A8+%28MOONDROP%29+%E7%AB%B9-CHU+II",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -8680,8 +8680,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=final+E3000",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -8751,8 +8751,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Truthear+HEXA",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -8822,8 +8822,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+IER-M7",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -8892,8 +8892,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Apple+AirPods+4+%28%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E6%90%AD%E8%BC%89%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -8965,8 +8965,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Samsung+Galaxy+Buds3+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -9036,8 +9036,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Google+Pixel+Buds+Pro+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -9104,8 +9104,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Anker+Soundcore+P40i",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -9177,8 +9177,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Victor+HA-FX550T",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -9245,8 +9245,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+MDR-CD900ST",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -9315,8 +9315,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sennheiser+HD+660S2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -9388,8 +9388,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Anker+Soundcore+Space+One",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -9460,8 +9460,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Apple+AirPods+Max+%28USB-C%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -9533,8 +9533,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+WF-1000XM4",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -9605,8 +9605,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+WH-1000XM4",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -9677,8 +9677,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Technics+EAH-AZ60M2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -9748,8 +9748,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Bose+QuietComfort+Earbuds+II",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -9817,8 +9817,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+WF-C510",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -9891,8 +9891,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+LinkBuds+Fit+%28WF-LS910N%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -9963,8 +9963,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+LinkBuds+Open+%28WF-L910%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -10033,8 +10033,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sony+MDR-MV1",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10106,8 +10106,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Audio-Technica+ATH-TWX9",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -10175,8 +10175,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Audio-Technica+ATH-TWX7",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -10243,8 +10243,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Audio-Technica+ATH-M50x",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10315,8 +10315,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=JBL+LIVE+BEAM+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -10385,8 +10385,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=JBL+TUNE+BEAM+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
@@ -10458,8 +10458,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Yamaha+TW-E7B",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -10528,8 +10528,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Beats+Studio+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -10600,8 +10600,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Beats+Fit+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -10674,8 +10674,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Bowers+%26+Wilkins+Pi8",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10746,8 +10746,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Bowers+%26+Wilkins+Px8",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10818,8 +10818,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Bang+%26+Olufsen+Beoplay+EX",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10889,8 +10889,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Marshall+Major+V",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -10959,8 +10959,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Marshall+Motif+II+A.N.C.",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11029,8 +11029,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=beyerdynamic+DT+990+PRO+%28250%CE%A9%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11099,8 +11099,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=AKG+K701",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11170,8 +11170,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Bose+QuietComfort+Headphones",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -11243,8 +11243,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=CMF+by+Nothing+Buds+Pro+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -11316,8 +11316,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=AVIOT+TE-ZX1",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11385,8 +11385,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=AVIOT+TE-Q3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -11459,8 +11459,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=final+ZE3000",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -11533,8 +11533,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=final+ZE8000+MK2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11602,8 +11602,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=final+VR3000+for+Gaming",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -11674,8 +11674,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=HUAWEI+FreeClip",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11747,8 +11747,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=HUAWEI+FreeBuds+Pro+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11820,8 +11820,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Edifier+NeoBuds+Pro+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11895,8 +11895,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Edifier+STAX+SPIRIT+S5",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -11965,8 +11965,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=EarFun+Wave+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -12036,8 +12036,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=EarFun+Free+Pro+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -12109,8 +12109,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Noble+Audio+FoKus+Mystique",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -12179,8 +12179,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Meze+Audio+99+Classics",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -12251,8 +12251,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Devialet+Gemini+II",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -12321,8 +12321,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Shokz+OpenFit+Air",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -12391,8 +12391,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E6%9C%88%E9%9B%A8+%28MOONDROP%29+Blessing+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -12461,8 +12461,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E6%9C%88%E9%9B%A8+%28MOONDROP%29+Space+Travel",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12532,8 +12532,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Truthear+x+Crinacle+ZERO%3ARED",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12603,8 +12603,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=SIMGOT+EA500+LM",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12673,8 +12673,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=SIMGOT+EW200",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12744,8 +12744,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=7Hz+x+Crinacle+Zero%3A2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12815,8 +12815,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=7Hz+Timeless",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -12885,8 +12885,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=TANGZU+Wan%27er+S.G+%28%E4%B8%8A%E5%AE%98%E5%A9%89%E5%85%90%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -12956,8 +12956,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=KZ+ZS10+Pro+X",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -13025,8 +13025,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=KZ+Castor+%28Improved+Bass%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -13096,8 +13096,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Kiwi+Ears+Cadenza",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -13167,8 +13167,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Kiwi+Ears+Orchestra+Lite",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13237,8 +13237,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=LETSHUOER+S12+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13305,8 +13305,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=FiiO+JD1",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style",
@@ -13376,8 +13376,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=FiiO+FT1",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13446,8 +13446,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=AFUL+Performer+5",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13516,8 +13516,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=TANCHJIM+ORIGIN",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13586,8 +13586,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=DUNU+x+Gizaudio+DaVinci",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13656,8 +13656,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=THIEAUDIO+Hype+4",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -13728,8 +13728,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=SOUNDPEATS+Air4+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -13800,8 +13800,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=SOUNDPEATS+Capsule3+Pro%2B",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -13870,8 +13870,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=QCY+MeloBuds+Pro+%28HT08%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -13938,8 +13938,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Xiaomi+Redmi+Buds+6+Lite",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -14010,8 +14010,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Xiaomi+Buds+5",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "beginner_value"
@@ -14080,8 +14080,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Apple+AirPods+Pro+%28%E7%AC%AC1%E4%B8%96%E4%BB%A3%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "apple_fit",
@@ -14154,8 +14154,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Sennheiser+MOMENTUM+True+Wireless+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -14226,8 +14226,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=Anker+Soundcore+Liberty+3+Pro",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream"
@@ -14295,8 +14295,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E6%9C%88%E9%9B%A8+%28MOONDROP%29+Aria+%282021%29",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "unique_style"
@@ -14366,8 +14366,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=EarFun+Air+Pro+3",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [],
       "iphone_fit": "good",
@@ -14436,8 +14436,8 @@
       "amazon_search_url": "https://www.amazon.co.jp/s?k=JBL+TOUR+PRO+2",
       "rental_affiliate": ""
     },
-    "price_source": "manual_seed",
-    "updated_at": "2026-12-24T02:42:40+09:00",
+    "price_source": "master_reference",
+    "updated_at": "2026-12-25T14:25:51+09:00",
     "profile": {
       "personas": [
         "mainstream",
